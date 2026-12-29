@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Pest Early Warning — Cabbage &amp; Tomato</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="bg-emerald-50/60 text-slate-800 min-h-screen flex flex-col">
+  <header class="bg-gradient-to-r from-emerald-900 via-emerald-800 to-green-700 text-white shadow">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-xl font-bold">AI-Based Pest Early Warning &amp; Crop Risk System</h1>
+        <p class="text-xs text-emerald-100">Focus Crops: Cabbage &amp; Tomato • SIRT Bhopal CSE Major Project</p>
+      </div>
+      <span id="api-status" class="text-xs font-semibold px-3 py-1 rounded-full bg-white/15 border border-white/25">Checking API...</span>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-4 py-6 space-y-6 flex-1">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- Weather & Crop Input Card -->
+      <div class="lg:col-span-5 bg-white rounded-2xl border border-emerald-200 p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between border-b border-emerald-100 pb-2">
+          <h2 class="font-bold text-emerald-950">1. Crop &amp; Weather Inputs</h2>
+          <button id="btn-fetch-weather" type="button" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-800 hover:bg-emerald-200">Fetch Live Weather</button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Crop</label>
+            <select id="crop_type" class="w-full rounded-xl border border-emerald-200 px-3 py-2 text-sm">
+              <option value="Cabbage">Cabbage (पत्ता गोभी)</option>
+              <option value="Tomato">Tomato (टमाटर)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Growth Stage</label>
+            <select id="crop_stage" class="w-full rounded-xl border border-emerald-200 px-3 py-2 text-sm"></select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">MP District</label>
+            <select id="region" class="w-full rounded-xl border border-emerald-200 px-3 py-2 text-sm">
+              <option value="Bhopal">Bhopal</option>
+              <option value="Sagar">Sagar</option>
+              <option value="Jabalpur">Jabalpur</option>
+              <option value="Indore">Indore</option>
+              <option value="Betul">Betul</option>
+              <option value="Sehore">Sehore</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">ML Model</label>
+            <select id="model_name" class="w-full rounded-xl border border-emerald-200 px-3 py-2 text-sm">
+              <option value="XGBoost">XGBoost</option>
+              <option value="Random Forest">Random Forest</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Temp (°C)</label>
+            <input id="temperature_c" type="number" step="0.5" value="24.0" class="w-full rounded-xl border border-emerald-200 px-2.5 py-1.5 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Humidity (%)</label>
+            <input id="humidity_pct" type="number" step="1" value="84" class="w-full rounded-xl border border-emerald-200 px-2.5 py-1.5 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">7d Rain (mm)</label>
+            <input id="rainfall_7d_mm" type="number" step="1" value="52" class="w-full rounded-xl border border-emerald-200 px-2.5 py-1.5 text-sm" />
+          </div>
+        </div>
+
+        <button id="btn-predict" type="button" class="w-full rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-2.5 text-sm">Run AI Risk Prediction</button>
+      </div>
+
+      <!-- Prediction Result Card -->
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-emerald-200 p-5 shadow-sm space-y-4">
+        <h2 class="font-bold text-emerald-950 border-b border-emerald-100 pb-2">2. Risk Prediction &amp; IPM Solution</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div id="risk-box" class="rounded-xl border border-emerald-200 bg-emerald-50 p-3">
+            <p class="text-xs font-bold text-slate-500 uppercase">Risk Level</p>
+            <p id="out-risk" class="text-2xl font-extrabold text-emerald-800 mt-1">—</p>
+            <p id="out-conf" class="text-xs text-slate-600 mt-0.5">Run prediction</p>
+          </div>
+          <div class="rounded-xl border border-emerald-200 p-3">
+            <p class="text-xs font-bold text-slate-500 uppercase">Likely Pests</p>
+            <p id="out-pests" class="text-sm font-bold text-emerald-950 mt-1">—</p>
+          </div>
+          <div class="rounded-xl border border-emerald-200 p-3">
+            <p class="text-xs font-bold text-slate-500 uppercase">THI Index</p>
+            <p id="out-thi" class="text-2xl font-extrabold text-emerald-800 mt-1">—</p>
+          </div>
+        </div>
+        <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-3.5 text-sm text-emerald-950">
+          <strong>Recommended IPM Cure:</strong> <span id="out-ipm">Submit inputs to view crop-specific IPM guidance.</span>
+        </div>
+
+        <!-- Leaf & Crop Image Receiver -->
+        <div class="border-t border-emerald-100 pt-3 space-y-2">
+          <h3 class="text-sm font-bold text-emerald-950">3. Leaf &amp; Crop Image Receiver (Backend ExG Validation)</h3>
+          <div class="flex flex-wrap items-center gap-3">
+            <input id="leaf-file" type="file" accept="image/*" class="text-xs file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-emerald-100 file:text-emerald-900 file:font-semibold" />
+            <button id="btn-analyze-leaf" type="button" class="px-3.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold">Analyze Leaf Image</button>
+          </div>
+          <p id="leaf-result" class="text-xs text-slate-600">Upload a Cabbage or Tomato leaf photo (non-crop images are automatically rejected).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logs Table -->
+    <div class="bg-white rounded-2xl border border-emerald-200 p-5 shadow-sm">
+      <h2 class="font-bold text-emerald-950 mb-3">Recent Predictions &amp; Field Logs (SQLite)</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead>
+            <tr class="bg-emerald-900 text-white">
+              <th class="py-2 px-3">ID</th><th class="py-2 px-3">Crop / Stage</th><th class="py-2 px-3">Model</th><th class="py-2 px-3">Risk</th><th class="py-2 px-3">IPM Action</th>
+            </tr>
+          </thead>
+          <tbody id="logs-body" class="divide-y divide-emerald-100"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const STAGES = {
+      Cabbage: ["Seedling", "Vegetative", "Head Formation", "Maturity"],
+      Tomato: ["Seedling", "Vegetative", "Flowering", "Fruit Set"]
+    };
+
+    function updateStages() {
+      const crop = document.getElementById("crop_type").value;
+      document.getElementById("crop_stage").innerHTML = STAGES[crop].map(s => `<option value="${s}">${s}</option>`).join("");
+    }
+
+    async function checkHealth() {
+      try {
+        const r = await fetch("/api/v1/health");
+        const d = await r.json();
+        document.getElementById("api-status").textContent = d.model_loaded ? "API Online • ML Ready" : "API Online • Fallback Mode";
+      } catch {
+        document.getElementById("api-status").textContent = "API Offline (Start uvicorn)";
+      }
+    }
+
+    async function loadLogs() {
+      try {
+        const r = await fetch("/api/v1/logs");
+        const d = await r.json();
+        document.getElementById("logs-body").innerHTML = d.predictions.map(p => `
+          <tr>
+            <td class="py-2 px-3 font-semibold">${p.id}</td>
+            <td class="py-2 px-3">${p.crop}</td>
+            <td class="py-2 px-3">${p.source}</td>
+            <td class="py-2 px-3 font-bold">${p.risk}</td>
+            <td class="py-2 px-3">${p.note}</td>
+          </tr>`).join("") || `<tr><td colspan="5" class="py-3 text-center text-slate-400">No predictions logged yet.</td></tr>`;
+      } catch {}
+    }
+
+    document.getElementById("crop_type").addEventListener("change", updateStages);
+
+    document.getElementById("btn-fetch-weather").addEventListener("click", async () => {
+      const region = document.getElementById("region").value;
+      const r = await fetch(`/api/v1/weather?region=${encodeURIComponent(region)}`);
+      const d = await r.json();
+      document.getElementById("temperature_c").value = d.temperature_c;
+      document.getElementById("humidity_pct").value = d.humidity_pct;
+      document.getElementById("rainfall_7d_mm").value = d.rainfall_7d_mm;
+    });
+
+    document.getElementById("btn-predict").addEventListener("click", async () => {
+      const payload = {
+        crop_type: document.getElementById("crop_type").value,
+        crop_stage: document.getElementById("crop_stage").value,
+        region: document.getElementById("region").value,
+        model_name: document.getElementById("model_name").value,
+        temperature_c: parseFloat(document.getElementById("temperature_c").value),
+        humidity_pct: parseFloat(document.getElementById("humidity_pct").value),
+        rainfall_7d_mm: parseFloat(document.getElementById("rainfall_7d_mm").value)
+      };
+      const r = await fetch("/api/v1/predict", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const d = await r.json();
+      document.getElementById("out-risk").textContent = d.risk_level.toUpperCase();
+      document.getElementById("out-conf").textContent = `Confidence: ${d.confidence_pct}% (${d.model_used})`;
+      document.getElementById("out-pests").textContent = d.likely_pests.join(", ");
+      document.getElementById("out-thi").textContent = d.thi_index;
+      document.getElementById("out-ipm").textContent = d.ipm_action;
+      loadLogs();
+    });
+
+    document.getElementById("btn-analyze-leaf").addEventListener("click", async () => {
+      const fileInput = document.getElementById("leaf-file");
+      if (!fileInput.files.length) return;
+      const fd = new FormData();
+      fd.append("file", fileInput.files[0]);
+      fd.append("crop_type", document.getElementById("crop_type").value);
+      const r = await fetch("/api/v1/analyze-leaf", { method: "POST", body: fd });
+      const d = await r.json();
+      const out = document.getElementById("leaf-result");
+      if (!d.accepted) {
+        out.className = "text-xs font-bold text-red-700";
+        out.textContent = `${d.status}: ${d.reason}`;
+      } else {
+        out.className = "text-xs font-semibold text-emerald-800";
+        out.textContent = `Visual Risk: ${d.visual_risk} (${d.symptom}) | Green: ${d.green_pct}%, Yellow: ${d.yellow_pct}%, Brown: ${d.brown_pct}% — ${d.ipm_action}`;
+      }
+    });
+
+    updateStages();
+    checkHealth();
+    loadLogs();
+  </script>
+</body>
+</html>

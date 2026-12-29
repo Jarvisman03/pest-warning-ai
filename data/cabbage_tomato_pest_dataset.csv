@@ -1,0 +1,1201 @@
+crop_type,crop_stage,region,temperature_c,humidity_pct,rainfall_7d_mm,thi_index,risk_label
+Cabbage,Maturity,Indore,26.1,85.2,1.9,77.29,1
+Cabbage,Head Formation,Betul,20.3,71.8,23.0,66.81,1
+Cabbage,Maturity,Betul,28.2,78.5,3.4,79.8,1
+Tomato,Fruit Set,Bhopal,31.9,67.3,22.5,83.68,1
+Cabbage,Maturity,Jabalpur,19.6,67.1,10.0,65.63,1
+Tomato,Flowering,Bhopal,29.7,98.0,22.8,85.07,2
+Tomato,Vegetative,Bhopal,33.1,66.3,5.8,85.34,0
+Cabbage,Head Formation,Betul,26.1,79.6,24.9,76.57,2
+Tomato,Vegetative,Sehore,31.9,71.4,6.4,84.34,1
+Cabbage,Maturity,Betul,25.5,51.6,12.4,72.49,0
+Tomato,Flowering,Bhopal,35.0,55.0,24.8,85.7,0
+Cabbage,Seedling,Betul,22.9,80.2,23.0,71.53,1
+Tomato,Seedling,Jabalpur,31.8,65.1,36.5,83.16,1
+Cabbage,Maturity,Bhopal,24.7,74.0,18.1,73.83,0
+Tomato,Fruit Set,Sehore,26.0,74.9,2.6,75.81,2
+Tomato,Seedling,Bhopal,21.5,75.3,7.0,68.98,0
+Tomato,Seedling,Jabalpur,30.8,66.5,3.6,81.99,0
+Tomato,Flowering,Jabalpur,20.3,48.2,40.5,65.44,0
+Cabbage,Head Formation,Jabalpur,29.1,67.0,16.0,79.6,1
+Cabbage,Head Formation,Sagar,16.8,67.3,3.1,61.42,0
+Tomato,Vegetative,Betul,24.5,46.3,38.9,70.71,0
+Tomato,Flowering,Jabalpur,27.6,92.0,8.2,80.64,2
+Tomato,Vegetative,Betul,34.3,80.5,5.3,89.86,0
+Cabbage,Seedling,Indore,18.5,59.0,7.8,63.59,0
+Tomato,Flowering,Sagar,20.1,52.8,25.2,65.55,0
+Cabbage,Vegetative,Jabalpur,36.0,77.8,10.2,92.01,0
+Tomato,Vegetative,Sehore,25.4,58.8,0.5,73.22,0
+Cabbage,Seedling,Sehore,21.1,57.5,3.7,67.17,0
+Cabbage,Vegetative,Sagar,31.7,73.8,4.2,84.57,0
+Tomato,Fruit Set,Sagar,22.7,57.1,13.5,69.27,0
+Cabbage,Maturity,Sehore,27.1,77.4,46.9,77.95,2
+Cabbage,Maturity,Sehore,24.5,65.6,25.1,72.56,0
+Cabbage,Maturity,Bhopal,22.9,70.3,22.4,70.67,1
+Tomato,Seedling,Betul,25.4,84.6,1.6,76.1,1
+Cabbage,Vegetative,Bhopal,14.5,95.1,23.1,58.05,1
+Tomato,Flowering,Sagar,34.8,51.4,4.6,84.73,0
+Cabbage,Maturity,Jabalpur,21.1,76.7,9.6,68.42,1
+Tomato,Seedling,Betul,17.2,67.3,18.3,62.12,0
+Cabbage,Seedling,Sehore,27.0,53.4,7.9,74.78,0
+Tomato,Fruit Set,Sagar,32.5,76.1,20.8,86.19,2
+Tomato,Fruit Set,Jabalpur,28.7,70.6,7.9,79.48,1
+Cabbage,Head Formation,Jabalpur,35.8,98.0,31.5,96.09,2
+Cabbage,Vegetative,Indore,23.7,88.9,40.9,73.69,2
+Tomato,Vegetative,Sagar,26.7,52.1,14.8,74.15,0
+Cabbage,Vegetative,Bhopal,28.2,70.7,47.1,78.69,2
+Cabbage,Head Formation,Sagar,14.9,56.6,37.7,58.63,1
+Tomato,Seedling,Jabalpur,29.2,93.9,8.8,83.68,1
+Tomato,Fruit Set,Sehore,29.7,62.4,3.6,79.66,1
+Tomato,Seedling,Betul,28.7,59.7,29.1,77.84,1
+Cabbage,Maturity,Jabalpur,23.9,72.7,64.5,72.48,1
+Tomato,Seedling,Jabalpur,41.6,98.0,5.9,106.28,0
+Cabbage,Vegetative,Bhopal,15.9,88.7,1.1,60.42,1
+Tomato,Seedling,Sehore,29.8,51.3,57.4,78.11,1
+Tomato,Flowering,Indore,26.0,66.4,21.0,74.97,1
+Tomato,Fruit Set,Sehore,26.3,70.6,16.2,75.87,1
+Cabbage,Vegetative,Jabalpur,23.8,96.2,6.4,74.49,2
+Tomato,Vegetative,Jabalpur,22.2,63.0,21.0,69.12,0
+Cabbage,Maturity,Jabalpur,28.5,78.1,63.2,80.18,2
+Cabbage,Maturity,Indore,22.4,62.2,28.7,69.25,0
+Tomato,Flowering,Betul,26.5,85.6,1.7,78.03,2
+Tomato,Seedling,Indore,27.2,50.4,10.4,74.57,0
+Tomato,Vegetative,Betul,24.0,52.8,13.3,70.68,0
+Cabbage,Seedling,Indore,18.4,88.2,12.9,64.67,1
+Tomato,Flowering,Indore,27.9,74.2,17.0,78.68,2
+Cabbage,Maturity,Sehore,13.3,92.7,43.4,56.02,1
+Cabbage,Maturity,Betul,26.5,87.0,20.9,78.08,1
+Tomato,Vegetative,Betul,26.8,65.7,3.2,75.93,1
+Cabbage,Head Formation,Jabalpur,21.3,92.7,29.6,69.86,2
+Cabbage,Maturity,Indore,22.1,90.6,16.5,70.99,1
+Cabbage,Vegetative,Bhopal,34.8,69.1,4.2,88.35,0
+Cabbage,Head Formation,Indore,29.2,49.6,50.0,77.1,1
+Cabbage,Vegetative,Jabalpur,24.4,79.3,17.8,73.88,2
+Cabbage,Maturity,Bhopal,19.4,78.4,0.4,65.85,1
+Tomato,Flowering,Bhopal,28.6,76.0,5.8,80.14,2
+Tomato,Fruit Set,Betul,25.5,75.8,1.4,75.26,2
+Cabbage,Seedling,Bhopal,11.0,53.8,7.8,53.42,0
+Cabbage,Seedling,Betul,20.4,74.8,49.5,67.26,2
+Tomato,Vegetative,Bhopal,23.7,88.3,38.8,73.49,1
+Cabbage,Seedling,Betul,17.1,67.0,4.3,61.91,0
+Tomato,Flowering,Indore,29.5,52.4,2.3,77.86,0
+Cabbage,Head Formation,Jabalpur,18.7,64.5,30.6,64.09,2
+Cabbage,Head Formation,Betul,21.0,76.6,3.9,68.19,2
+Tomato,Vegetative,Jabalpur,32.8,63.0,20.6,84.29,1
+Tomato,Vegetative,Indore,29.2,97.3,1.1,84.23,1
+Tomato,Vegetative,Bhopal,23.3,73.0,41.2,71.49,1
+Cabbage,Seedling,Jabalpur,13.3,43.0,17.6,56.51,0
+Cabbage,Vegetative,Jabalpur,28.1,58.5,1.3,76.88,0
+Cabbage,Head Formation,Indore,23.0,80.7,68.9,71.77,2
+Cabbage,Vegetative,Indore,36.0,75.1,50.3,91.43,2
+Tomato,Seedling,Sehore,27.2,65.4,74.6,76.56,1
+Tomato,Fruit Set,Jabalpur,30.6,78.0,28.1,83.45,2
+Cabbage,Seedling,Sagar,24.5,67.7,13.5,72.83,0
+Tomato,Seedling,Jabalpur,20.0,88.5,7.4,67.4,0
+Tomato,Flowering,Bhopal,14.0,59.8,7.8,57.36,0
+Cabbage,Head Formation,Betul,22.5,70.8,8.2,70.21,1
+Cabbage,Vegetative,Bhopal,18.2,84.6,13.1,64.2,2
+Tomato,Seedling,Indore,25.3,89.8,17.5,76.41,1
+Cabbage,Vegetative,Jabalpur,20.0,58.8,30.2,65.71,1
+Tomato,Seedling,Sagar,24.8,85.2,23.3,75.11,1
+Cabbage,Vegetative,Sagar,17.5,75.5,31.3,62.67,2
+Tomato,Fruit Set,Indore,22.5,78.6,10.6,70.7,1
+Cabbage,Vegetative,Jabalpur,23.6,98.0,62.9,74.35,2
+Cabbage,Head Formation,Bhopal,15.2,59.6,18.5,58.97,0
+Tomato,Flowering,Indore,23.7,81.5,10.3,72.9,1
+Tomato,Fruit Set,Betul,28.4,46.3,0.5,75.65,1
+Cabbage,Seedling,Betul,23.0,51.6,14.9,69.3,0
+Tomato,Fruit Set,Indore,15.5,50.7,9.7,59.29,0
+Tomato,Seedling,Bhopal,37.5,50.4,15.5,88.01,0
+Cabbage,Maturity,Bhopal,23.4,97.5,19.6,73.84,1
+Tomato,Seedling,Bhopal,21.1,61.6,18.8,67.4,0
+Tomato,Vegetative,Sagar,30.1,59.3,1.8,79.76,0
+Tomato,Flowering,Betul,30.2,79.4,0.7,83.12,2
+Tomato,Seedling,Jabalpur,28.7,46.6,28.4,76.0,0
+Cabbage,Head Formation,Betul,25.9,75.4,3.2,75.83,2
+Cabbage,Maturity,Jabalpur,23.5,63.3,2.1,70.93,0
+Cabbage,Head Formation,Sehore,29.5,57.4,30.9,78.66,2
+Tomato,Fruit Set,Sehore,17.8,63.3,11.6,62.82,0
+Cabbage,Maturity,Sagar,25.2,79.3,13.5,75.11,1
+Tomato,Fruit Set,Indore,25.8,65.9,29.2,74.57,2
+Cabbage,Seedling,Jabalpur,19.9,97.9,7.6,67.62,2
+Cabbage,Seedling,Jabalpur,23.8,59.8,47.8,71.0,1
+Cabbage,Vegetative,Jabalpur,12.7,71.8,31.5,55.33,1
+Cabbage,Maturity,Jabalpur,13.1,78.7,29.9,55.88,0
+Cabbage,Seedling,Indore,23.5,62.0,4.0,70.84,1
+Cabbage,Seedling,Jabalpur,24.1,77.9,4.7,73.26,1
+Tomato,Flowering,Jabalpur,30.6,86.8,8.8,84.98,2
+Cabbage,Seedling,Sagar,30.2,65.6,77.6,80.98,0
+Tomato,Fruit Set,Jabalpur,32.3,34.2,1.2,78.32,0
+Cabbage,Seedling,Indore,17.0,69.2,23.3,61.75,0
+Cabbage,Maturity,Bhopal,21.7,86.7,37.1,70.07,2
+Tomato,Vegetative,Jabalpur,30.7,67.8,2.0,82.07,0
+Cabbage,Seedling,Bhopal,20.8,55.0,6.6,66.61,0
+Tomato,Fruit Set,Jabalpur,27.0,84.9,11.4,78.73,2
+Tomato,Fruit Set,Betul,34.8,72.2,7.2,88.99,1
+Cabbage,Vegetative,Sehore,22.3,79.7,14.7,70.57,2
+Tomato,Seedling,Bhopal,31.4,80.1,3.1,85.12,1
+Cabbage,Seedling,Bhopal,16.4,46.0,0.2,60.42,0
+Tomato,Flowering,Indore,30.1,62.4,60.4,80.25,2
+Cabbage,Maturity,Indore,33.3,97.0,14.4,91.32,0
+Cabbage,Seedling,Sagar,25.5,78.2,15.1,75.51,1
+Tomato,Vegetative,Betul,29.2,41.2,0.3,75.87,0
+Cabbage,Head Formation,Betul,31.2,96.2,8.8,87.61,1
+Cabbage,Head Formation,Sagar,23.1,56.7,3.9,69.83,0
+Cabbage,Seedling,Sehore,21.7,70.9,42.9,68.96,1
+Tomato,Fruit Set,Bhopal,26.5,51.8,3.1,73.84,0
+Tomato,Vegetative,Indore,30.1,73.9,13.8,82.01,1
+Cabbage,Head Formation,Bhopal,27.6,72.5,51.4,78.12,2
+Cabbage,Head Formation,Jabalpur,24.1,90.0,24.9,74.39,2
+Tomato,Fruit Set,Bhopal,28.6,65.0,21.2,78.49,1
+Cabbage,Vegetative,Jabalpur,18.5,76.4,14.1,64.4,2
+Cabbage,Seedling,Jabalpur,19.4,92.1,130.0,66.45,2
+Tomato,Seedling,Sagar,16.9,40.1,27.8,60.94,0
+Cabbage,Head Formation,Bhopal,10.0,77.5,7.2,50.99,1
+Tomato,Fruit Set,Sehore,23.7,54.6,6.5,70.48,0
+Cabbage,Head Formation,Jabalpur,32.5,72.5,8.5,85.49,0
+Cabbage,Head Formation,Jabalpur,24.0,98.0,3.9,75.03,2
+Cabbage,Head Formation,Indore,19.3,84.7,3.7,66.0,2
+Tomato,Fruit Set,Bhopal,29.2,74.4,16.2,80.74,2
+Tomato,Seedling,Sagar,27.2,69.3,38.5,77.04,1
+Cabbage,Maturity,Sagar,19.8,63.8,20.8,65.63,1
+Cabbage,Vegetative,Bhopal,22.3,45.5,13.8,67.89,0
+Tomato,Seedling,Sagar,27.0,67.6,3.8,76.49,1
+Tomato,Fruit Set,Jabalpur,22.0,72.3,11.4,69.55,1
+Tomato,Vegetative,Bhopal,19.0,55.5,23.6,64.13,0
+Cabbage,Vegetative,Jabalpur,27.8,62.5,62.6,76.98,2
+Cabbage,Maturity,Jabalpur,24.1,73.4,64.2,72.87,2
+Tomato,Fruit Set,Jabalpur,26.4,48.8,2.6,73.35,1
+Cabbage,Seedling,Jabalpur,18.6,85.8,6.7,64.85,2
+Tomato,Flowering,Betul,18.1,63.2,25.4,63.21,1
+Cabbage,Seedling,Betul,21.1,98.0,7.2,69.82,1
+Tomato,Vegetative,Jabalpur,27.5,74.7,25.8,78.24,2
+Cabbage,Seedling,Bhopal,25.2,55.9,9.2,72.65,0
+Cabbage,Seedling,Bhopal,26.9,78.9,19.5,77.74,1
+Tomato,Flowering,Indore,29.2,25.0,14.3,73.44,0
+Cabbage,Vegetative,Sehore,24.6,55.7,2.7,71.8,1
+Cabbage,Seedling,Betul,34.3,72.0,31.2,88.22,1
+Cabbage,Maturity,Indore,21.4,71.5,94.7,68.52,1
+Cabbage,Vegetative,Jabalpur,22.2,68.0,11.6,69.45,1
+Cabbage,Maturity,Indore,16.3,87.5,11.0,61.05,0
+Cabbage,Seedling,Jabalpur,24.5,50.6,6.6,71.17,0
+Tomato,Fruit Set,Indore,20.5,73.0,6.9,67.22,1
+Cabbage,Vegetative,Indore,19.3,84.2,11.7,66.04,2
+Tomato,Flowering,Jabalpur,29.3,79.5,28.7,81.63,2
+Cabbage,Vegetative,Jabalpur,21.7,61.8,7.0,68.23,1
+Cabbage,Seedling,Betul,25.7,66.8,50.4,74.48,1
+Cabbage,Maturity,Sagar,29.9,65.0,46.7,80.44,1
+Tomato,Flowering,Sagar,26.1,62.9,17.5,74.69,1
+Cabbage,Maturity,Sehore,24.3,80.6,41.2,73.75,2
+Tomato,Flowering,Betul,27.5,83.7,19.3,79.32,2
+Cabbage,Vegetative,Betul,24.7,64.6,46.1,72.77,2
+Cabbage,Vegetative,Sagar,25.7,58.6,15.3,73.62,1
+Tomato,Vegetative,Indore,23.7,55.1,40.2,70.47,0
+Cabbage,Maturity,Sehore,15.2,69.1,17.2,59.07,0
+Tomato,Flowering,Jabalpur,34.9,70.2,15.3,88.66,0
+Cabbage,Head Formation,Jabalpur,30.0,65.6,20.2,80.63,1
+Cabbage,Vegetative,Bhopal,16.1,78.4,36.8,60.62,2
+Tomato,Fruit Set,Indore,26.4,44.1,8.4,72.76,1
+Cabbage,Seedling,Jabalpur,36.0,63.8,67.6,88.98,0
+Tomato,Seedling,Indore,27.8,69.7,8.8,77.99,0
+Tomato,Flowering,Betul,30.8,63.8,7.5,81.46,1
+Cabbage,Head Formation,Betul,18.4,89.2,1.0,64.67,2
+Tomato,Seedling,Sehore,33.7,85.0,8.6,89.77,1
+Cabbage,Head Formation,Betul,25.9,53.0,26.1,73.16,1
+Cabbage,Vegetative,Sagar,30.2,68.2,7.7,81.31,0
+Cabbage,Seedling,Indore,28.2,66.9,12.5,78.25,0
+Tomato,Flowering,Bhopal,27.5,56.8,31.5,75.86,1
+Cabbage,Head Formation,Betul,21.5,68.6,111.4,68.41,2
+Tomato,Flowering,Indore,24.1,88.7,27.9,74.24,2
+Tomato,Vegetative,Sagar,27.1,68.1,28.9,76.66,1
+Tomato,Vegetative,Sagar,24.8,68.2,3.6,73.31,1
+Cabbage,Seedling,Bhopal,27.7,74.6,22.3,78.43,0
+Cabbage,Seedling,Jabalpur,22.6,72.0,69.2,70.4,1
+Cabbage,Seedling,Indore,20.0,68.4,39.3,66.24,1
+Cabbage,Head Formation,Indore,35.5,97.2,1.5,95.34,1
+Tomato,Flowering,Jabalpur,26.9,53.0,10.0,74.57,0
+Cabbage,Vegetative,Indore,22.8,77.1,23.4,71.15,2
+Cabbage,Head Formation,Indore,25.5,71.9,11.7,74.75,1
+Tomato,Fruit Set,Indore,30.6,65.9,16.7,81.5,2
+Tomato,Fruit Set,Jabalpur,37.2,97.4,5.6,98.31,1
+Cabbage,Seedling,Sagar,16.2,53.5,21.3,60.3,0
+Cabbage,Seedling,Indore,18.3,62.0,1.0,63.45,1
+Tomato,Vegetative,Sagar,31.9,60.7,75.7,82.58,1
+Tomato,Seedling,Betul,18.4,34.3,1.6,62.54,0
+Cabbage,Maturity,Betul,29.1,77.8,30.5,81.11,2
+Cabbage,Maturity,Bhopal,25.1,64.3,30.8,73.38,1
+Tomato,Flowering,Jabalpur,16.1,69.3,22.9,60.42,0
+Cabbage,Seedling,Indore,25.4,93.7,6.5,77.03,1
+Cabbage,Head Formation,Jabalpur,19.1,86.6,39.7,65.72,2
+Tomato,Fruit Set,Betul,19.7,82.5,13.0,66.54,1
+Cabbage,Vegetative,Indore,18.0,63.2,21.5,63.09,1
+Tomato,Seedling,Sagar,32.5,69.5,6.8,84.97,0
+Cabbage,Maturity,Betul,21.4,60.3,38.4,67.69,1
+Cabbage,Head Formation,Sehore,30.0,66.8,3.9,80.77,1
+Cabbage,Head Formation,Bhopal,30.9,77.1,0.8,83.86,1
+Cabbage,Maturity,Sagar,26.4,72.8,2.9,76.23,0
+Cabbage,Maturity,Sehore,33.0,83.5,10.5,88.37,0
+Cabbage,Maturity,Bhopal,23.4,83.8,120.1,72.69,2
+Cabbage,Maturity,Sagar,16.7,72.7,13.0,61.42,0
+Cabbage,Maturity,Indore,20.6,37.3,9.3,65.21,0
+Cabbage,Maturity,Jabalpur,20.1,55.5,21.5,65.63,0
+Cabbage,Vegetative,Betul,32.1,69.2,6.1,84.32,0
+Cabbage,Vegetative,Betul,17.8,64.1,12.3,62.85,0
+Cabbage,Seedling,Indore,23.6,49.8,12.1,69.87,0
+Cabbage,Vegetative,Jabalpur,16.1,84.3,9.2,60.69,1
+Cabbage,Maturity,Sagar,25.6,98.0,36.9,77.89,2
+Cabbage,Seedling,Jabalpur,24.4,64.6,2.5,72.4,0
+Tomato,Vegetative,Indore,26.2,76.4,74.4,76.43,2
+Tomato,Seedling,Sehore,29.8,62.4,24.4,79.89,0
+Tomato,Vegetative,Betul,32.1,42.0,2.5,79.49,0
+Cabbage,Head Formation,Sagar,15.8,90.6,56.7,60.31,2
+Tomato,Fruit Set,Bhopal,29.5,43.9,10.2,76.66,1
+Tomato,Vegetative,Indore,28.4,72.4,20.7,79.23,1
+Tomato,Vegetative,Jabalpur,26.7,41.7,19.3,72.86,0
+Cabbage,Head Formation,Bhopal,23.9,59.2,90.2,71.07,2
+Cabbage,Seedling,Sagar,11.7,98.0,8.2,53.13,0
+Cabbage,Head Formation,Sehore,14.2,88.6,0.7,57.66,1
+Tomato,Seedling,Bhopal,31.0,71.8,5.0,83.08,0
+Cabbage,Maturity,Sagar,19.7,98.0,15.4,67.35,1
+Cabbage,Vegetative,Bhopal,34.3,85.9,8.9,90.88,1
+Cabbage,Vegetative,Betul,20.8,77.5,24.4,68.07,2
+Cabbage,Head Formation,Bhopal,27.1,81.2,1.9,78.33,2
+Cabbage,Maturity,Sagar,17.2,49.1,12.7,61.57,0
+Tomato,Vegetative,Sagar,21.3,84.8,11.6,69.23,0
+Tomato,Flowering,Indore,34.7,65.8,0.9,87.52,1
+Cabbage,Vegetative,Jabalpur,18.7,67.4,3.0,64.32,1
+Tomato,Flowering,Betul,34.8,66.3,32.1,87.82,1
+Cabbage,Vegetative,Jabalpur,27.3,61.9,10.9,76.21,1
+Tomato,Flowering,Betul,27.7,48.7,42.9,75.04,1
+Tomato,Flowering,Jabalpur,33.1,67.8,34.8,85.6,2
+Cabbage,Head Formation,Sagar,33.5,51.6,5.1,83.09,0
+Cabbage,Vegetative,Sagar,22.6,76.6,27.8,70.81,2
+Tomato,Fruit Set,Jabalpur,20.6,72.9,0.9,67.45,1
+Cabbage,Seedling,Betul,16.1,67.0,43.8,60.43,0
+Tomato,Flowering,Betul,31.1,50.3,57.2,79.62,1
+Cabbage,Vegetative,Sagar,20.8,79.0,13.6,68.15,2
+Cabbage,Seedling,Sagar,22.7,73.0,27.5,70.66,1
+Tomato,Vegetative,Sehore,28.6,57.3,16.4,77.35,0
+Cabbage,Seedling,Sehore,15.0,33.5,49.1,58.63,0
+Tomato,Fruit Set,Jabalpur,33.5,65.4,55.6,85.69,2
+Cabbage,Vegetative,Jabalpur,23.7,85.7,85.5,73.34,2
+Tomato,Seedling,Sagar,19.1,54.0,48.4,64.17,0
+Tomato,Seedling,Sagar,28.7,66.4,20.7,78.84,0
+Cabbage,Vegetative,Sehore,25.0,77.5,4.0,74.67,2
+Tomato,Flowering,Sehore,25.7,47.4,17.7,72.28,0
+Tomato,Seedling,Sagar,26.8,62.1,7.3,75.5,0
+Tomato,Fruit Set,Betul,22.8,58.5,25.9,69.55,0
+Cabbage,Vegetative,Sehore,22.1,68.9,20.3,69.44,1
+Cabbage,Head Formation,Sehore,15.1,72.4,24.3,58.92,0
+Tomato,Seedling,Sagar,26.7,76.3,2.2,77.19,1
+Cabbage,Vegetative,Betul,10.0,85.2,20.4,50.65,1
+Cabbage,Vegetative,Betul,21.0,61.8,36.1,67.34,1
+Tomato,Flowering,Jabalpur,28.7,91.7,18.6,82.46,2
+Tomato,Seedling,Jabalpur,20.4,63.3,9.9,66.51,0
+Cabbage,Seedling,Betul,20.8,66.6,19.8,67.31,0
+Cabbage,Vegetative,Sagar,18.3,79.4,6.3,64.09,2
+Cabbage,Head Formation,Jabalpur,17.8,80.1,23.5,63.39,1
+Cabbage,Seedling,Jabalpur,28.2,39.2,2.4,74.4,0
+Tomato,Fruit Set,Sehore,21.4,55.5,44.1,67.41,0
+Cabbage,Maturity,Bhopal,12.3,85.6,18.5,54.43,0
+Tomato,Fruit Set,Betul,30.0,31.8,2.1,75.38,0
+Cabbage,Head Formation,Betul,28.4,69.5,101.8,78.9,2
+Tomato,Fruit Set,Sagar,30.2,62.2,6.8,80.36,1
+Cabbage,Maturity,Jabalpur,26.1,73.8,45.1,75.97,1
+Tomato,Vegetative,Indore,36.5,85.9,6.5,94.56,0
+Tomato,Fruit Set,Bhopal,24.0,66.7,14.9,72.01,1
+Cabbage,Maturity,Sagar,20.7,49.4,3.6,66.14,0
+Tomato,Fruit Set,Sehore,20.0,52.6,6.9,65.34,0
+Cabbage,Vegetative,Bhopal,25.5,64.5,0.7,73.99,1
+Cabbage,Maturity,Sehore,13.4,52.7,34.9,56.53,0
+Cabbage,Vegetative,Sagar,24.3,65.5,6.8,72.26,1
+Cabbage,Seedling,Jabalpur,19.3,74.0,42.6,65.44,1
+Tomato,Seedling,Jabalpur,25.2,71.9,1.5,74.37,0
+Tomato,Fruit Set,Bhopal,30.7,66.3,72.5,81.77,2
+Cabbage,Head Formation,Sehore,19.1,80.5,11.6,65.45,2
+Cabbage,Seedling,Jabalpur,32.6,87.8,1.2,88.42,0
+Cabbage,Head Formation,Indore,22.4,72.5,15.1,70.13,1
+Cabbage,Head Formation,Sehore,19.2,84.8,15.8,65.76,2
+Tomato,Vegetative,Betul,28.1,62.2,13.5,77.34,1
+Tomato,Vegetative,Sehore,23.6,59.3,7.7,70.78,0
+Tomato,Fruit Set,Sagar,23.6,58.7,26.2,70.72,0
+Cabbage,Vegetative,Jabalpur,31.4,98.0,30.5,88.19,2
+Tomato,Vegetative,Betul,23.6,58.5,6.4,70.68,0
+Cabbage,Vegetative,Jabalpur,26.6,59.2,58.3,74.94,1
+Cabbage,Seedling,Betul,14.9,95.9,39.5,58.76,1
+Tomato,Vegetative,Sehore,21.9,89.9,0.4,70.65,0
+Tomato,Flowering,Jabalpur,22.6,78.3,16.0,70.87,1
+Tomato,Vegetative,Indore,32.6,43.1,0.0,80.3,0
+Cabbage,Vegetative,Betul,11.8,67.4,7.6,54.11,0
+Cabbage,Maturity,Sehore,21.8,78.2,22.7,69.6,1
+Cabbage,Vegetative,Betul,11.4,78.7,14.3,53.22,1
+Cabbage,Maturity,Jabalpur,11.1,75.8,29.3,52.85,0
+Tomato,Flowering,Indore,30.8,82.0,32.1,84.52,2
+Tomato,Fruit Set,Jabalpur,33.6,77.7,34.6,88.21,2
+Tomato,Fruit Set,Jabalpur,35.3,54.9,10.7,86.1,0
+Tomato,Vegetative,Bhopal,29.6,76.7,10.9,81.69,1
+Cabbage,Vegetative,Jabalpur,30.1,59.4,9.8,79.85,0
+Cabbage,Seedling,Indore,14.8,43.5,130.0,58.41,0
+Tomato,Seedling,Bhopal,30.8,58.4,11.8,80.62,0
+Tomato,Seedling,Bhopal,24.0,65.5,27.9,71.94,1
+Cabbage,Head Formation,Indore,25.6,56.8,0.9,73.25,1
+Tomato,Fruit Set,Bhopal,26.5,78.2,37.8,76.99,2
+Cabbage,Maturity,Sagar,18.9,63.4,10.1,64.39,0
+Tomato,Vegetative,Indore,36.5,89.4,21.5,95.43,0
+Cabbage,Seedling,Jabalpur,19.5,73.4,5.8,65.73,1
+Cabbage,Head Formation,Indore,13.4,79.6,6.6,56.35,1
+Tomato,Flowering,Indore,16.7,64.0,15.0,61.26,0
+Cabbage,Vegetative,Bhopal,16.1,64.2,1.9,60.35,0
+Cabbage,Head Formation,Bhopal,25.4,55.7,0.4,72.86,0
+Tomato,Fruit Set,Sagar,23.6,75.6,2.4,72.24,0
+Tomato,Seedling,Indore,14.0,58.8,4.6,57.36,0
+Tomato,Flowering,Betul,32.6,39.2,9.4,79.65,0
+Cabbage,Head Formation,Sagar,18.8,57.8,1.5,63.97,1
+Cabbage,Seedling,Betul,17.3,90.1,7.3,62.77,0
+Cabbage,Head Formation,Jabalpur,15.6,62.5,51.4,59.64,1
+Cabbage,Vegetative,Bhopal,10.0,66.7,1.8,51.48,0
+Tomato,Fruit Set,Jabalpur,23.1,98.0,26.4,73.48,2
+Tomato,Vegetative,Bhopal,28.6,52.6,3.2,76.72,0
+Tomato,Vegetative,Indore,24.6,70.5,5.5,73.22,0
+Cabbage,Seedling,Sagar,24.7,75.3,11.5,73.87,1
+Tomato,Flowering,Jabalpur,26.3,63.4,5.0,75.01,2
+Cabbage,Vegetative,Sagar,11.6,75.0,17.0,53.56,1
+Tomato,Vegetative,Jabalpur,24.7,68.5,6.5,73.21,0
+Cabbage,Seedling,Indore,17.8,60.7,1.8,62.68,0
+Tomato,Fruit Set,Sehore,28.7,82.5,23.5,81.09,2
+Tomato,Fruit Set,Indore,24.8,98.0,0.6,76.51,2
+Tomato,Fruit Set,Indore,28.8,46.9,32.0,76.15,1
+Cabbage,Vegetative,Bhopal,25.4,54.3,43.2,72.75,1
+Tomato,Seedling,Bhopal,28.3,67.6,6.2,78.43,1
+Cabbage,Maturity,Betul,17.7,73.8,9.4,62.93,0
+Tomato,Seedling,Jabalpur,30.3,29.0,8.1,75.27,0
+Tomato,Fruit Set,Sagar,30.8,62.0,12.1,81.21,1
+Cabbage,Head Formation,Betul,27.5,58.1,3.3,75.98,1
+Cabbage,Vegetative,Sagar,17.8,52.7,42.6,62.43,0
+Tomato,Vegetative,Sagar,28.0,51.2,2.4,75.77,0
+Tomato,Seedling,Sehore,29.3,76.7,11.2,81.33,1
+Cabbage,Seedling,Betul,16.0,51.7,9.3,60.01,0
+Cabbage,Head Formation,Betul,21.0,85.5,1.1,68.92,2
+Tomato,Flowering,Sagar,25.8,46.9,6.9,72.37,0
+Tomato,Seedling,Jabalpur,21.1,67.5,11.8,67.76,0
+Cabbage,Vegetative,Sagar,24.2,77.4,11.0,73.41,2
+Tomato,Fruit Set,Jabalpur,27.0,61.0,8.0,75.72,1
+Tomato,Seedling,Betul,30.6,70.0,24.7,82.29,1
+Tomato,Fruit Set,Betul,23.5,40.9,2.7,68.89,0
+Cabbage,Seedling,Bhopal,20.5,64.8,41.9,66.7,1
+Cabbage,Seedling,Betul,24.1,78.9,3.8,73.41,1
+Cabbage,Maturity,Jabalpur,20.6,72.9,0.6,67.36,1
+Tomato,Vegetative,Betul,27.7,55.9,4.8,76.02,0
+Cabbage,Seedling,Bhopal,34.1,64.7,16.7,86.47,0
+Tomato,Vegetative,Betul,25.6,72.9,60.0,75.06,2
+Tomato,Fruit Set,Indore,31.7,72.8,12.4,84.4,2
+Cabbage,Maturity,Sehore,24.2,61.9,5.6,71.78,0
+Cabbage,Seedling,Betul,20.0,73.8,12.5,66.53,1
+Cabbage,Seedling,Jabalpur,23.2,80.4,19.3,72.09,1
+Tomato,Vegetative,Betul,23.8,60.2,4.2,71.07,0
+Cabbage,Vegetative,Betul,28.9,98.0,26.5,83.66,2
+Tomato,Vegetative,Sagar,23.2,51.8,28.7,69.58,0
+Tomato,Fruit Set,Sehore,29.9,75.6,0.3,82.05,2
+Cabbage,Seedling,Jabalpur,23.3,45.9,50.4,69.11,0
+Cabbage,Maturity,Jabalpur,19.4,98.0,5.4,66.86,1
+Cabbage,Maturity,Bhopal,16.5,72.5,16.8,61.13,0
+Tomato,Vegetative,Sagar,26.4,55.8,49.8,74.25,0
+Tomato,Seedling,Jabalpur,30.5,84.2,43.6,84.4,2
+Tomato,Fruit Set,Jabalpur,25.3,79.9,31.5,75.39,2
+Cabbage,Seedling,Bhopal,17.2,72.2,3.1,62.23,0
+Cabbage,Head Formation,Sehore,22.5,61.2,8.9,69.37,0
+Tomato,Flowering,Sehore,28.7,70.3,3.8,79.36,2
+Tomato,Flowering,Jabalpur,22.1,48.7,43.8,67.85,0
+Cabbage,Head Formation,Bhopal,21.8,70.7,10.4,69.05,1
+Cabbage,Maturity,Bhopal,14.3,85.2,7.0,57.81,0
+Tomato,Seedling,Betul,23.8,67.2,39.4,71.72,0
+Cabbage,Maturity,Sagar,10.0,86.5,6.1,50.6,0
+Cabbage,Head Formation,Jabalpur,28.0,79.7,35.5,79.59,2
+Cabbage,Seedling,Betul,26.3,80.5,85.0,77.09,2
+Cabbage,Head Formation,Sehore,24.3,56.7,31.3,71.44,2
+Cabbage,Vegetative,Jabalpur,15.0,98.0,8.3,58.94,0
+Tomato,Fruit Set,Indore,27.6,84.6,3.1,79.59,2
+Cabbage,Head Formation,Sagar,34.5,85.6,4.0,91.25,1
+Tomato,Flowering,Bhopal,33.5,61.6,39.4,84.98,2
+Tomato,Fruit Set,Betul,25.0,63.4,4.0,73.07,1
+Tomato,Flowering,Sagar,25.3,73.5,10.5,74.7,2
+Cabbage,Head Formation,Sehore,23.4,83.6,0.1,72.7,2
+Tomato,Seedling,Sehore,30.0,73.5,12.5,81.84,1
+Cabbage,Vegetative,Jabalpur,24.3,89.6,23.5,74.72,2
+Tomato,Fruit Set,Jabalpur,30.1,34.7,4.8,75.91,1
+Cabbage,Head Formation,Sehore,13.5,75.7,0.4,56.46,1
+Tomato,Vegetative,Betul,41.3,80.5,3.1,101.16,0
+Tomato,Flowering,Jabalpur,17.2,65.2,11.0,62.02,0
+Tomato,Fruit Set,Sagar,24.0,90.5,19.1,74.36,2
+Cabbage,Maturity,Betul,23.1,55.4,14.0,69.68,0
+Tomato,Flowering,Sagar,33.5,91.6,25.7,90.77,2
+Cabbage,Vegetative,Sagar,35.9,92.7,5.5,95.1,1
+Tomato,Seedling,Bhopal,31.4,51.5,7.5,80.33,0
+Tomato,Seedling,Bhopal,15.3,75.6,17.7,59.33,0
+Tomato,Vegetative,Betul,26.1,79.9,59.8,76.67,2
+Tomato,Flowering,Sagar,19.5,78.0,26.6,65.91,2
+Tomato,Vegetative,Sehore,31.0,43.1,17.0,78.39,0
+Tomato,Flowering,Bhopal,26.6,58.3,18.1,74.77,0
+Cabbage,Head Formation,Betul,23.5,62.2,57.8,70.93,2
+Cabbage,Head Formation,Betul,23.6,67.0,50.0,71.45,2
+Cabbage,Vegetative,Bhopal,30.7,48.2,75.0,78.77,0
+Cabbage,Head Formation,Sehore,18.5,80.6,17.4,64.54,2
+Tomato,Vegetative,Indore,35.2,61.5,4.4,87.41,0
+Cabbage,Vegetative,Sehore,21.9,97.5,1.9,71.25,2
+Tomato,Seedling,Betul,28.0,64.4,12.8,77.57,0
+Cabbage,Vegetative,Sagar,21.3,73.0,41.0,68.46,2
+Cabbage,Head Formation,Sagar,26.5,98.0,1.1,79.47,2
+Tomato,Fruit Set,Jabalpur,24.8,62.0,29.8,72.72,2
+Tomato,Seedling,Indore,27.9,82.9,11.3,79.99,1
+Cabbage,Seedling,Betul,14.8,69.8,7.3,58.49,0
+Cabbage,Maturity,Sagar,19.6,90.5,7.9,66.75,1
+Cabbage,Maturity,Jabalpur,23.8,80.2,79.1,72.98,2
+Cabbage,Head Formation,Indore,23.2,82.7,2.0,72.18,2
+Tomato,Flowering,Sagar,27.3,66.5,6.9,76.85,1
+Tomato,Seedling,Jabalpur,34.4,68.0,4.1,87.5,0
+Tomato,Vegetative,Indore,38.6,66.2,16.1,93.22,0
+Tomato,Flowering,Betul,30.3,71.7,25.0,81.99,2
+Tomato,Flowering,Indore,35.1,73.4,11.1,89.68,1
+Tomato,Vegetative,Bhopal,36.0,71.2,49.8,90.64,0
+Tomato,Fruit Set,Jabalpur,30.3,42.3,16.2,77.34,1
+Tomato,Fruit Set,Bhopal,30.2,64.8,13.8,80.82,2
+Tomato,Seedling,Jabalpur,25.6,84.2,2.4,76.38,1
+Cabbage,Seedling,Jabalpur,23.3,74.0,31.0,71.7,2
+Tomato,Fruit Set,Jabalpur,30.6,77.5,29.2,83.39,2
+Cabbage,Maturity,Betul,26.3,71.4,1.7,75.98,0
+Cabbage,Head Formation,Betul,24.7,48.5,44.0,71.22,1
+Cabbage,Head Formation,Jabalpur,24.1,66.7,17.4,72.21,1
+Cabbage,Maturity,Indore,24.0,72.6,69.4,72.53,2
+Tomato,Flowering,Sehore,22.8,71.0,17.5,70.59,0
+Cabbage,Vegetative,Betul,25.5,92.6,37.8,77.12,2
+Cabbage,Head Formation,Indore,17.5,58.5,2.1,62.23,0
+Cabbage,Seedling,Betul,21.5,76.8,18.2,69.08,1
+Tomato,Fruit Set,Sehore,34.6,72.6,5.8,88.68,1
+Cabbage,Maturity,Sagar,25.9,49.5,23.0,72.84,0
+Cabbage,Seedling,Jabalpur,11.5,86.5,6.5,53.05,0
+Tomato,Vegetative,Sehore,33.4,54.5,12.8,83.48,0
+Cabbage,Head Formation,Bhopal,14.7,48.6,2.6,58.28,0
+Cabbage,Vegetative,Jabalpur,18.3,71.9,30.1,63.79,2
+Cabbage,Head Formation,Betul,18.2,62.4,8.6,63.38,1
+Cabbage,Head Formation,Indore,29.4,92.5,13.1,83.87,2
+Cabbage,Vegetative,Indore,16.6,71.2,33.4,61.21,1
+Cabbage,Maturity,Sagar,28.6,67.4,37.5,78.91,2
+Cabbage,Maturity,Betul,25.2,70.8,15.1,74.26,0
+Cabbage,Vegetative,Indore,31.0,64.8,17.1,81.99,1
+Tomato,Seedling,Sagar,18.0,87.3,2.7,63.96,0
+Tomato,Fruit Set,Jabalpur,22.7,65.3,14.7,70.05,0
+Cabbage,Head Formation,Jabalpur,20.1,52.0,40.7,65.43,1
+Cabbage,Vegetative,Indore,21.9,62.8,4.7,68.62,2
+Tomato,Flowering,Sagar,29.9,64.4,29.3,80.34,2
+Cabbage,Head Formation,Sehore,24.5,89.3,41.5,75.01,2
+Cabbage,Vegetative,Betul,13.8,74.0,9.0,57.04,0
+Tomato,Seedling,Bhopal,21.1,52.5,35.6,66.8,0
+Tomato,Fruit Set,Sehore,32.3,75.4,25.8,85.7,2
+Tomato,Fruit Set,Indore,21.9,80.5,20.7,70.02,1
+Cabbage,Seedling,Betul,24.2,31.9,0.8,68.89,0
+Cabbage,Maturity,Bhopal,21.6,56.0,9.0,67.7,0
+Cabbage,Seedling,Sagar,22.9,86.6,9.4,72.06,1
+Cabbage,Vegetative,Sagar,23.0,63.8,16.6,70.27,1
+Cabbage,Vegetative,Jabalpur,32.1,54.3,67.4,81.73,0
+Tomato,Fruit Set,Bhopal,27.4,62.0,31.1,76.33,2
+Tomato,Vegetative,Sehore,34.5,55.2,18.5,85.04,0
+Cabbage,Seedling,Indore,28.4,86.6,5.3,81.22,1
+Cabbage,Seedling,Sehore,16.2,77.5,2.9,60.78,0
+Tomato,Vegetative,Betul,21.5,77.6,1.3,69.13,0
+Tomato,Flowering,Bhopal,24.0,43.7,8.1,69.83,1
+Cabbage,Seedling,Betul,12.0,96.5,18.1,53.65,0
+Tomato,Seedling,Betul,30.4,64.3,25.4,80.99,1
+Tomato,Vegetative,Indore,25.2,75.0,40.9,74.63,2
+Cabbage,Maturity,Sagar,24.8,86.9,0.2,75.21,1
+Tomato,Vegetative,Indore,24.6,61.3,11.9,72.35,0
+Cabbage,Vegetative,Sehore,19.2,87.4,45.0,65.89,2
+Tomato,Vegetative,Betul,30.4,58.3,27.9,80.01,1
+Tomato,Fruit Set,Jabalpur,22.6,55.2,0.6,68.99,0
+Tomato,Vegetative,Bhopal,20.6,58.5,24.4,66.53,0
+Cabbage,Vegetative,Indore,22.0,64.5,1.8,68.96,1
+Cabbage,Vegetative,Jabalpur,13.5,76.2,37.5,56.55,1
+Tomato,Flowering,Bhopal,26.9,95.6,13.4,79.91,2
+Tomato,Fruit Set,Betul,32.4,82.6,24.7,87.19,2
+Cabbage,Seedling,Jabalpur,25.0,75.2,9.2,74.45,1
+Tomato,Seedling,Jabalpur,24.2,52.3,2.5,70.86,0
+Tomato,Seedling,Betul,32.4,65.7,1.6,84.11,1
+Tomato,Seedling,Sagar,35.4,67.1,2.8,88.77,0
+Tomato,Flowering,Bhopal,20.2,77.5,23.7,66.99,1
+Cabbage,Head Formation,Indore,24.8,93.4,20.3,75.96,2
+Tomato,Fruit Set,Jabalpur,24.1,51.9,3.8,70.73,1
+Cabbage,Maturity,Sehore,19.0,60.4,18.9,64.44,0
+Cabbage,Seedling,Sagar,26.1,88.0,71.9,77.64,2
+Cabbage,Maturity,Sagar,19.8,67.3,5.2,65.9,1
+Cabbage,Head Formation,Bhopal,18.4,62.7,3.2,63.56,1
+Cabbage,Vegetative,Sehore,26.4,64.2,11.3,75.29,1
+Tomato,Vegetative,Jabalpur,25.5,68.6,34.6,74.35,1
+Cabbage,Maturity,Sagar,19.3,98.0,27.8,66.7,1
+Tomato,Fruit Set,Sagar,37.2,91.6,4.3,97.09,1
+Cabbage,Seedling,Sehore,23.2,54.2,90.2,69.77,0
+Tomato,Seedling,Sagar,31.5,72.2,12.9,83.94,1
+Cabbage,Seedling,Sehore,28.5,86.8,28.8,81.4,1
+Tomato,Vegetative,Betul,34.6,62.0,41.7,86.61,0
+Cabbage,Seedling,Betul,20.4,70.2,9.0,66.91,1
+Tomato,Flowering,Sagar,31.1,85.5,1.3,85.61,2
+Cabbage,Seedling,Jabalpur,10.0,42.2,30.8,52.54,0
+Cabbage,Vegetative,Bhopal,23.0,98.0,31.5,73.25,2
+Cabbage,Maturity,Jabalpur,22.2,49.6,16.6,67.97,0
+Cabbage,Vegetative,Sagar,21.7,71.6,29.8,68.99,1
+Cabbage,Vegetative,Jabalpur,14.6,61.0,9.1,58.21,0
+Tomato,Fruit Set,Sagar,27.1,91.2,16.0,79.58,2
+Tomato,Flowering,Sehore,34.6,71.2,13.1,88.47,0
+Cabbage,Seedling,Indore,25.5,94.8,74.3,77.36,2
+Cabbage,Vegetative,Sehore,15.3,98.0,3.4,59.6,1
+Cabbage,Head Formation,Sehore,25.8,98.0,87.2,78.18,2
+Tomato,Vegetative,Bhopal,32.8,63.9,4.0,84.41,1
+Tomato,Seedling,Indore,25.4,69.8,6.7,74.39,0
+Cabbage,Vegetative,Betul,24.1,43.4,100.5,69.87,2
+Tomato,Fruit Set,Bhopal,23.7,65.4,12.5,71.43,0
+Tomato,Fruit Set,Sagar,23.3,72.1,24.9,71.45,1
+Cabbage,Head Formation,Sagar,24.0,87.3,20.9,73.92,2
+Tomato,Vegetative,Jabalpur,27.1,86.9,9.7,79.18,1
+Tomato,Fruit Set,Betul,28.5,62.4,1.2,78.0,1
+Tomato,Vegetative,Betul,32.5,54.0,16.0,82.14,0
+Cabbage,Head Formation,Betul,15.7,65.8,17.6,59.87,0
+Tomato,Seedling,Sagar,28.5,98.0,1.0,83.01,1
+Tomato,Seedling,Jabalpur,28.8,74.5,9.1,80.15,1
+Cabbage,Head Formation,Bhopal,26.2,89.7,20.0,78.02,2
+Tomato,Seedling,Indore,21.2,83.7,4.5,69.06,0
+Cabbage,Seedling,Sehore,19.4,82.4,30.9,66.05,2
+Cabbage,Maturity,Bhopal,27.3,89.3,62.9,79.82,2
+Cabbage,Seedling,Indore,15.8,90.6,70.0,60.25,1
+Cabbage,Head Formation,Sehore,16.4,64.7,53.0,60.83,1
+Tomato,Seedling,Bhopal,31.3,70.0,12.8,83.25,0
+Tomato,Seedling,Bhopal,33.6,92.2,15.4,90.95,1
+Tomato,Vegetative,Sagar,26.7,55.6,31.8,74.65,1
+Cabbage,Maturity,Jabalpur,25.8,79.6,3.5,76.09,1
+Tomato,Fruit Set,Sagar,23.9,73.5,18.7,72.46,1
+Tomato,Seedling,Bhopal,24.4,60.1,1.3,71.91,1
+Cabbage,Head Formation,Sehore,32.8,69.4,34.5,85.47,1
+Tomato,Flowering,Bhopal,28.8,62.0,16.1,78.34,1
+Cabbage,Maturity,Sagar,23.3,75.8,37.9,71.81,2
+Tomato,Vegetative,Indore,24.5,56.4,4.2,71.64,0
+Cabbage,Seedling,Indore,21.7,79.7,20.6,69.6,1
+Cabbage,Head Formation,Sagar,23.9,59.7,16.4,71.16,0
+Cabbage,Seedling,Sehore,25.8,85.7,4.9,76.79,1
+Tomato,Seedling,Sehore,31.8,70.7,14.9,84.16,1
+Cabbage,Maturity,Bhopal,18.1,79.9,1.1,63.81,1
+Cabbage,Seedling,Betul,18.0,67.0,37.7,63.24,1
+Cabbage,Seedling,Sehore,15.5,70.4,65.0,59.58,0
+Tomato,Seedling,Indore,32.6,61.7,9.8,83.75,1
+Cabbage,Head Formation,Bhopal,24.4,67.2,1.4,72.58,1
+Cabbage,Seedling,Bhopal,19.0,72.6,78.3,64.91,2
+Cabbage,Seedling,Bhopal,24.6,53.6,25.0,71.5,0
+Cabbage,Seedling,Jabalpur,29.8,73.2,26.6,81.59,0
+Cabbage,Seedling,Bhopal,17.0,71.1,2.0,61.8,0
+Tomato,Seedling,Bhopal,35.0,51.9,54.2,85.15,0
+Tomato,Flowering,Betul,31.2,81.6,18.8,85.09,2
+Tomato,Seedling,Bhopal,28.8,71.9,13.6,79.79,1
+Cabbage,Maturity,Indore,26.8,74.6,6.7,77.09,0
+Tomato,Flowering,Sagar,32.3,62.4,0.2,83.46,1
+Cabbage,Vegetative,Sagar,20.1,73.5,6.0,66.74,1
+Cabbage,Seedling,Jabalpur,19.3,77.5,17.5,65.64,1
+Cabbage,Head Formation,Betul,27.9,67.4,12.2,77.89,1
+Tomato,Flowering,Bhopal,21.8,82.4,14.2,70.0,1
+Tomato,Flowering,Sehore,31.3,59.6,7.2,81.58,0
+Cabbage,Vegetative,Indore,14.5,87.0,15.6,58.13,1
+Cabbage,Head Formation,Jabalpur,19.3,79.8,1.2,65.71,2
+Cabbage,Seedling,Bhopal,21.7,65.8,0.4,68.51,1
+Tomato,Vegetative,Sagar,32.4,98.0,30.3,89.92,2
+Tomato,Flowering,Sagar,22.5,61.3,65.0,69.31,1
+Cabbage,Vegetative,Sehore,28.0,84.1,2.3,80.2,2
+Cabbage,Maturity,Sehore,26.3,49.5,9.2,73.28,0
+Tomato,Seedling,Indore,28.9,76.8,20.0,80.68,1
+Tomato,Vegetative,Indore,27.6,67.5,10.7,77.38,0
+Tomato,Seedling,Indore,26.3,75.3,17.1,76.35,1
+Tomato,Seedling,Betul,31.3,93.3,43.0,87.25,2
+Cabbage,Head Formation,Bhopal,23.0,79.6,8.0,71.6,2
+Cabbage,Head Formation,Sehore,26.5,60.7,26.5,75.01,0
+Cabbage,Seedling,Betul,19.1,57.7,61.7,64.41,1
+Cabbage,Head Formation,Indore,23.2,59.0,2.7,70.13,0
+Cabbage,Maturity,Bhopal,23.7,73.7,15.2,72.17,0
+Cabbage,Seedling,Betul,18.8,71.9,1.2,64.59,1
+Tomato,Fruit Set,Sagar,26.1,71.4,24.9,75.65,2
+Tomato,Vegetative,Betul,27.1,74.4,34.7,77.58,2
+Cabbage,Head Formation,Jabalpur,16.1,47.8,43.3,60.09,0
+Cabbage,Maturity,Indore,25.3,59.3,34.7,73.12,0
+Cabbage,Maturity,Sagar,26.5,62.0,48.2,75.16,1
+Tomato,Fruit Set,Indore,31.0,93.1,6.4,86.73,2
+Tomato,Fruit Set,Indore,28.1,62.6,9.9,77.53,1
+Tomato,Vegetative,Jabalpur,32.2,70.0,20.6,84.66,1
+Tomato,Flowering,Sehore,22.6,98.0,40.2,72.53,2
+Tomato,Vegetative,Sagar,36.9,79.9,43.6,93.87,1
+Cabbage,Maturity,Sehore,15.0,79.4,29.5,58.82,0
+Tomato,Flowering,Indore,37.1,97.7,19.4,98.31,1
+Tomato,Vegetative,Betul,25.9,61.7,2.2,74.15,0
+Cabbage,Maturity,Bhopal,13.3,81.9,9.0,56.14,0
+Tomato,Seedling,Betul,28.7,53.9,85.2,77.04,1
+Tomato,Flowering,Sehore,20.4,48.3,12.9,65.66,0
+Tomato,Fruit Set,Bhopal,18.0,89.3,12.2,64.05,0
+Cabbage,Seedling,Indore,28.0,79.7,8.0,79.68,1
+Tomato,Flowering,Jabalpur,33.2,68.3,25.8,85.78,2
+Tomato,Vegetative,Sehore,34.1,81.1,2.5,89.58,0
+Cabbage,Vegetative,Sagar,20.7,55.0,14.7,66.42,0
+Tomato,Flowering,Jabalpur,34.7,67.4,23.6,87.84,0
+Cabbage,Maturity,Indore,20.7,90.5,24.1,68.59,1
+Tomato,Fruit Set,Jabalpur,35.7,65.3,15.5,88.92,0
+Cabbage,Vegetative,Sagar,14.3,63.2,16.8,57.83,0
+Tomato,Seedling,Jabalpur,29.7,67.1,16.3,80.47,1
+Cabbage,Maturity,Betul,20.3,49.8,19.6,65.56,0
+Cabbage,Vegetative,Indore,14.7,50.4,12.8,58.34,0
+Tomato,Flowering,Jabalpur,29.3,75.1,14.4,80.96,2
+Cabbage,Seedling,Sagar,26.7,60.6,39.9,75.28,1
+Tomato,Fruit Set,Sagar,26.2,58.3,2.3,74.19,1
+Tomato,Flowering,Indore,30.3,56.9,1.8,79.74,1
+Cabbage,Seedling,Sagar,20.6,69.0,1.3,67.18,1
+Tomato,Flowering,Sagar,31.1,69.7,9.3,82.9,1
+Cabbage,Seedling,Jabalpur,25.9,55.3,12.0,73.55,0
+Tomato,Fruit Set,Sagar,31.4,73.4,15.9,84.04,2
+Tomato,Seedling,Sagar,29.2,70.8,13.1,80.23,0
+Cabbage,Vegetative,Jabalpur,33.3,73.1,37.5,86.86,1
+Tomato,Vegetative,Sehore,28.5,56.0,66.1,77.12,0
+Tomato,Vegetative,Sagar,36.5,74.7,2.1,92.12,0
+Cabbage,Seedling,Sehore,12.2,91.5,3.8,54.21,1
+Cabbage,Vegetative,Sehore,30.0,73.0,1.8,81.82,0
+Tomato,Seedling,Betul,27.3,77.7,8.3,78.27,1
+Tomato,Vegetative,Bhopal,18.2,80.9,15.4,64.09,0
+Cabbage,Seedling,Indore,23.8,63.2,10.7,71.39,1
+Cabbage,Seedling,Betul,33.1,72.6,42.0,86.5,0
+Cabbage,Head Formation,Jabalpur,28.5,62.9,19.6,78.13,1
+Tomato,Flowering,Sehore,26.2,88.0,24.2,77.72,2
+Tomato,Seedling,Indore,27.0,58.3,11.0,75.41,0
+Tomato,Flowering,Indore,25.5,88.5,8.3,76.68,2
+Tomato,Fruit Set,Betul,31.1,77.3,41.5,84.19,2
+Cabbage,Seedling,Bhopal,17.0,72.1,57.3,61.89,0
+Tomato,Seedling,Sehore,26.7,44.3,23.4,73.15,0
+Cabbage,Vegetative,Jabalpur,22.8,78.8,5.9,71.19,2
+Cabbage,Maturity,Jabalpur,32.9,57.3,0.4,83.27,0
+Cabbage,Maturity,Indore,18.5,79.9,17.8,64.5,1
+Cabbage,Maturity,Jabalpur,15.3,78.0,38.2,59.39,1
+Tomato,Flowering,Bhopal,27.1,38.9,1.3,72.99,1
+Cabbage,Maturity,Jabalpur,21.1,57.1,32.2,67.09,1
+Cabbage,Maturity,Jabalpur,17.9,61.1,7.1,62.89,0
+Tomato,Seedling,Bhopal,26.8,63.8,27.9,75.74,1
+Tomato,Seedling,Sagar,27.9,56.3,26.6,76.32,1
+Cabbage,Seedling,Bhopal,23.5,72.6,38.1,71.88,2
+Cabbage,Maturity,Indore,21.4,91.4,11.8,70.0,1
+Cabbage,Vegetative,Sehore,18.0,81.8,130.0,63.67,2
+Cabbage,Vegetative,Indore,19.5,65.2,19.0,65.39,1
+Cabbage,Vegetative,Bhopal,17.8,48.1,10.3,62.32,0
+Cabbage,Maturity,Jabalpur,12.8,84.6,14.0,55.34,0
+Tomato,Seedling,Betul,26.6,79.4,27.7,77.38,2
+Tomato,Seedling,Indore,26.8,48.9,21.4,73.88,0
+Cabbage,Vegetative,Indore,23.7,80.3,11.2,72.77,2
+Cabbage,Vegetative,Sagar,24.5,85.0,16.3,74.51,2
+Cabbage,Vegetative,Betul,25.0,87.3,16.2,75.66,2
+Cabbage,Vegetative,Indore,21.6,45.6,9.9,66.97,0
+Tomato,Seedling,Bhopal,36.6,49.8,10.3,86.76,0
+Cabbage,Seedling,Sehore,19.3,65.3,52.4,65.03,1
+Cabbage,Head Formation,Sehore,21.1,48.8,26.7,66.49,1
+Cabbage,Vegetative,Sagar,20.2,61.5,27.6,66.19,0
+Tomato,Fruit Set,Sehore,23.3,70.4,10.4,71.37,0
+Tomato,Vegetative,Bhopal,26.0,60.1,13.0,74.14,1
+Cabbage,Maturity,Jabalpur,23.0,93.8,18.6,72.89,1
+Tomato,Fruit Set,Sehore,27.2,64.8,20.5,76.43,1
+Tomato,Flowering,Jabalpur,28.7,51.1,10.6,76.64,1
+Tomato,Vegetative,Sehore,23.6,89.5,16.7,73.56,0
+Cabbage,Seedling,Bhopal,21.1,52.6,24.9,66.76,0
+Tomato,Flowering,Jabalpur,27.9,33.0,15.3,73.21,1
+Tomato,Seedling,Jabalpur,30.5,56.9,49.1,79.9,0
+Cabbage,Seedling,Sehore,11.7,55.9,37.0,54.25,0
+Cabbage,Vegetative,Jabalpur,25.9,55.4,3.2,73.53,0
+Tomato,Seedling,Sehore,29.6,93.0,13.9,84.19,1
+Tomato,Seedling,Bhopal,25.0,49.8,7.9,71.75,0
+Tomato,Seedling,Jabalpur,29.1,48.5,8.4,76.8,0
+Tomato,Seedling,Indore,33.7,56.7,6.8,84.27,0
+Cabbage,Maturity,Indore,20.6,61.8,10.6,66.65,0
+Cabbage,Vegetative,Sagar,25.5,49.6,46.5,72.24,1
+Cabbage,Head Formation,Bhopal,25.6,50.7,0.5,72.61,0
+Tomato,Vegetative,Betul,22.3,52.4,30.4,68.33,0
+Cabbage,Vegetative,Sagar,19.4,53.5,28.2,64.57,0
+Cabbage,Seedling,Sagar,23.2,77.5,56.4,71.81,2
+Tomato,Vegetative,Indore,30.8,68.2,9.0,82.27,1
+Cabbage,Head Formation,Sehore,17.8,57.2,25.5,62.65,0
+Cabbage,Vegetative,Sehore,24.2,74.9,31.9,73.07,2
+Cabbage,Head Formation,Sagar,22.6,67.7,1.8,70.08,1
+Cabbage,Head Formation,Sagar,28.8,71.3,61.8,79.71,2
+Tomato,Fruit Set,Betul,23.9,98.0,10.2,74.77,1
+Cabbage,Vegetative,Sagar,27.4,44.0,47.8,74.08,2
+Cabbage,Head Formation,Jabalpur,29.2,90.8,12.0,83.2,2
+Cabbage,Seedling,Jabalpur,17.6,58.1,23.2,62.31,0
+Cabbage,Head Formation,Sagar,23.2,75.3,32.1,71.6,2
+Cabbage,Maturity,Sagar,23.7,68.4,4.6,71.76,1
+Cabbage,Seedling,Betul,20.0,52.9,5.7,65.4,0
+Cabbage,Seedling,Jabalpur,24.4,88.8,10.5,74.83,1
+Tomato,Fruit Set,Sagar,24.0,77.0,2.5,73.07,2
+Tomato,Flowering,Betul,24.3,49.2,6.6,70.65,1
+Cabbage,Head Formation,Bhopal,29.9,67.7,24.5,80.76,1
+Tomato,Vegetative,Indore,33.3,73.4,2.9,86.97,1
+Cabbage,Head Formation,Indore,21.4,93.1,56.1,70.0,2
+Tomato,Flowering,Indore,28.5,73.4,26.4,79.52,2
+Tomato,Vegetative,Indore,24.3,77.5,75.6,73.48,2
+Cabbage,Vegetative,Sehore,19.5,80.2,10.2,66.03,2
+Tomato,Fruit Set,Indore,27.4,57.6,8.0,75.82,1
+Tomato,Vegetative,Bhopal,27.3,46.3,9.6,74.27,0
+Tomato,Vegetative,Bhopal,26.6,68.9,2.2,76.11,0
+Tomato,Seedling,Bhopal,24.8,76.6,7.8,74.19,1
+Cabbage,Vegetative,Betul,21.5,75.4,0.7,68.89,2
+Tomato,Seedling,Sagar,28.4,74.2,33.9,79.52,2
+Cabbage,Head Formation,Bhopal,20.8,69.8,43.1,67.5,2
+Cabbage,Maturity,Sehore,17.5,35.4,9.3,61.46,0
+Cabbage,Head Formation,Jabalpur,26.7,73.1,30.6,76.8,2
+Tomato,Fruit Set,Bhopal,23.4,42.3,11.8,68.93,0
+Tomato,Seedling,Sehore,23.7,50.2,0.2,70.0,0
+Cabbage,Maturity,Indore,26.5,78.1,8.6,77.05,1
+Cabbage,Maturity,Betul,32.2,67.1,20.5,84.07,0
+Cabbage,Seedling,Indore,30.1,72.4,1.0,81.82,0
+Tomato,Vegetative,Betul,23.5,58.9,9.6,70.5,0
+Cabbage,Head Formation,Indore,18.0,63.0,4.6,63.02,0
+Cabbage,Head Formation,Jabalpur,21.5,86.1,2.5,69.74,2
+Cabbage,Head Formation,Sehore,27.6,61.3,20.9,76.56,0
+Tomato,Fruit Set,Betul,34.4,71.0,1.0,88.15,0
+Cabbage,Vegetative,Jabalpur,36.0,76.0,25.0,91.61,1
+Cabbage,Vegetative,Jabalpur,33.0,70.4,47.5,85.84,1
+Tomato,Fruit Set,Sagar,29.4,55.4,7.2,78.21,0
+Cabbage,Head Formation,Bhopal,27.8,78.4,50.5,79.12,2
+Tomato,Fruit Set,Sagar,20.8,64.6,14.6,67.14,0
+Tomato,Flowering,Betul,30.0,83.9,45.6,83.52,2
+Tomato,Flowering,Sehore,23.1,56.8,21.7,69.8,0
+Tomato,Seedling,Indore,17.0,56.2,6.1,61.46,0
+Cabbage,Maturity,Jabalpur,35.0,71.6,24.3,89.08,0
+Tomato,Fruit Set,Sehore,38.1,83.0,0.4,96.58,1
+Cabbage,Seedling,Bhopal,29.0,60.2,2.7,78.43,0
+Cabbage,Head Formation,Sehore,17.5,44.2,26.8,61.83,0
+Tomato,Vegetative,Jabalpur,26.2,68.1,12.0,75.42,1
+Tomato,Fruit Set,Bhopal,29.0,76.3,11.6,80.75,2
+Tomato,Vegetative,Indore,33.5,75.2,7.6,87.63,1
+Tomato,Fruit Set,Sehore,42.0,50.1,5.0,93.83,0
+Tomato,Vegetative,Bhopal,37.3,58.0,9.1,89.45,0
+Tomato,Fruit Set,Sagar,34.5,86.4,2.2,91.44,1
+Cabbage,Maturity,Bhopal,21.6,81.0,3.2,69.46,1
+Tomato,Flowering,Jabalpur,28.6,67.6,3.2,78.89,1
+Tomato,Flowering,Sagar,34.8,64.0,0.6,87.33,0
+Cabbage,Head Formation,Sehore,27.4,47.7,4.4,74.51,1
+Tomato,Fruit Set,Indore,29.0,84.8,28.5,81.91,2
+Cabbage,Vegetative,Betul,19.4,60.8,11.2,64.92,1
+Tomato,Vegetative,Indore,21.1,51.8,5.4,66.81,0
+Tomato,Seedling,Betul,31.3,64.4,3.6,82.37,0
+Tomato,Seedling,Jabalpur,14.8,80.0,12.1,58.57,0
+Tomato,Flowering,Bhopal,24.1,66.0,5.3,72.09,1
+Tomato,Seedling,Jabalpur,23.2,87.2,25.2,72.59,1
+Tomato,Fruit Set,Betul,35.9,65.2,12.8,89.12,0
+Tomato,Fruit Set,Indore,24.5,68.2,47.6,72.92,2
+Cabbage,Vegetative,Indore,10.0,76.6,15.5,51.03,1
+Cabbage,Maturity,Bhopal,21.8,71.3,2.3,69.18,0
+Tomato,Flowering,Sagar,23.9,69.5,9.0,72.15,0
+Cabbage,Seedling,Sagar,19.6,86.6,24.4,66.53,1
+Cabbage,Vegetative,Betul,15.4,93.4,14.9,59.73,1
+Tomato,Vegetative,Sagar,28.3,60.9,28.4,77.45,1
+Tomato,Seedling,Sehore,27.1,60.7,14.2,75.78,1
+Cabbage,Seedling,Sehore,10.0,77.7,17.1,50.98,0
+Cabbage,Vegetative,Betul,13.9,57.6,41.2,57.29,0
+Cabbage,Head Formation,Jabalpur,19.5,98.0,0.6,67.06,2
+Tomato,Seedling,Jabalpur,16.6,82.5,31.8,61.44,1
+Tomato,Seedling,Indore,31.2,44.7,10.7,78.84,0
+Tomato,Seedling,Indore,16.5,45.3,50.4,60.53,0
+Tomato,Flowering,Sagar,37.2,72.7,17.3,92.77,1
+Tomato,Vegetative,Betul,26.1,77.2,14.3,76.28,1
+Tomato,Seedling,Jabalpur,22.1,54.2,11.3,68.28,0
+Cabbage,Seedling,Betul,16.4,54.3,3.9,60.64,0
+Cabbage,Maturity,Jabalpur,30.5,70.8,8.7,82.22,0
+Tomato,Flowering,Sehore,19.0,89.4,3.2,65.73,1
+Tomato,Fruit Set,Sagar,26.7,55.0,0.7,74.49,1
+Tomato,Fruit Set,Sehore,33.3,79.5,19.9,88.03,2
+Tomato,Fruit Set,Sagar,31.1,70.6,9.3,83.12,1
+Tomato,Vegetative,Indore,19.2,75.9,14.8,65.44,0
+Tomato,Seedling,Jabalpur,31.7,61.7,17.7,82.48,0
+Tomato,Vegetative,Betul,27.3,52.7,4.9,75.06,0
+Tomato,Vegetative,Betul,27.6,89.0,5.5,80.22,1
+Tomato,Fruit Set,Indore,29.5,76.8,36.8,81.65,2
+Tomato,Seedling,Sagar,24.6,71.2,3.9,73.37,0
+Cabbage,Seedling,Indore,27.4,79.5,43.2,78.7,2
+Tomato,Flowering,Jabalpur,23.4,72.5,33.8,71.67,2
+Tomato,Vegetative,Indore,30.1,71.9,20.2,81.71,1
+Cabbage,Head Formation,Betul,23.2,71.4,60.7,71.22,2
+Cabbage,Maturity,Sehore,31.3,57.3,12.2,81.14,0
+Cabbage,Seedling,Sehore,17.0,61.7,10.7,61.65,0
+Cabbage,Head Formation,Jabalpur,10.2,75.4,20.6,51.34,0
+Tomato,Fruit Set,Sehore,21.0,80.0,11.3,68.42,1
+Cabbage,Vegetative,Bhopal,17.0,80.5,4.1,62.02,1
+Tomato,Vegetative,Indore,23.8,69.4,4.2,71.9,0
+Tomato,Flowering,Sehore,18.8,52.2,0.2,63.74,0
+Tomato,Seedling,Jabalpur,21.6,64.5,20.4,68.27,0
+Tomato,Vegetative,Bhopal,29.0,94.9,9.4,83.37,1
+Tomato,Seedling,Jabalpur,22.9,72.5,4.3,70.92,0
+Tomato,Vegetative,Sagar,30.3,68.3,3.7,81.54,0
+Tomato,Fruit Set,Sehore,28.2,55.7,32.4,76.63,1
+Cabbage,Head Formation,Betul,31.8,94.7,0.8,88.32,1
+Tomato,Fruit Set,Jabalpur,30.7,57.0,1.1,80.28,0
+Cabbage,Head Formation,Betul,10.0,74.5,1.7,51.12,0
+Cabbage,Vegetative,Betul,31.0,76.4,16.9,83.93,1
+Tomato,Flowering,Bhopal,15.3,60.8,2.9,59.2,0
+Cabbage,Vegetative,Betul,22.8,90.0,50.9,72.23,2
+Cabbage,Maturity,Sehore,12.6,65.6,3.4,55.32,0
+Cabbage,Head Formation,Jabalpur,20.4,82.6,13.7,67.66,2
+Cabbage,Head Formation,Bhopal,32.4,82.4,19.2,87.15,1
+Cabbage,Vegetative,Jabalpur,21.4,74.7,30.4,68.69,2
+Tomato,Vegetative,Betul,28.0,97.9,17.4,82.09,1
+Tomato,Vegetative,Sehore,35.8,25.8,43.7,80.56,0
+Tomato,Flowering,Sagar,27.3,69.0,6.8,77.13,2
+Cabbage,Vegetative,Betul,19.0,83.0,4.9,65.47,2
+Tomato,Flowering,Jabalpur,23.0,50.3,28.1,69.15,0
+Tomato,Seedling,Jabalpur,22.3,60.9,11.6,69.03,0
+Cabbage,Seedling,Sehore,21.9,71.4,114.9,69.27,1
+Tomato,Seedling,Jabalpur,28.4,64.5,15.4,78.07,1
+Tomato,Flowering,Bhopal,28.2,66.7,6.2,78.21,1
+Tomato,Fruit Set,Bhopal,22.8,43.7,12.1,68.28,0
+Tomato,Vegetative,Indore,31.9,87.6,17.8,87.29,2
+Tomato,Seedling,Sagar,14.7,61.3,14.9,58.34,0
+Tomato,Vegetative,Sehore,29.4,80.0,8.3,81.93,1
+Tomato,Flowering,Sehore,28.0,58.7,8.2,76.78,0
+Cabbage,Vegetative,Jabalpur,13.7,69.3,8.3,56.95,0
+Tomato,Vegetative,Indore,28.8,56.9,7.8,77.66,0
+Tomato,Vegetative,Bhopal,32.9,68.1,20.0,85.32,0
+Cabbage,Vegetative,Betul,23.5,82.2,26.9,72.64,2
+Cabbage,Vegetative,Sehore,25.0,78.0,17.3,74.72,2
+Cabbage,Seedling,Sagar,18.8,94.9,7.9,65.6,1
+Tomato,Seedling,Jabalpur,14.0,54.4,72.1,57.38,0
+Cabbage,Head Formation,Sagar,28.2,67.5,17.4,78.29,1
+Cabbage,Head Formation,Jabalpur,20.4,98.0,42.2,68.59,2
+Cabbage,Vegetative,Bhopal,17.7,84.6,18.2,63.36,1
+Tomato,Seedling,Indore,27.0,66.8,10.9,76.38,1
+Cabbage,Maturity,Indore,15.2,57.3,13.0,59.06,0
+Tomato,Flowering,Jabalpur,20.4,94.8,40.2,68.32,2
+Cabbage,Vegetative,Indore,16.6,64.4,16.5,61.05,1
+Tomato,Seedling,Sehore,33.5,73.5,21.4,87.29,1
+Tomato,Fruit Set,Bhopal,35.5,71.0,21.5,89.79,0
+Tomato,Vegetative,Betul,23.2,48.4,38.9,69.28,0
+Tomato,Flowering,Betul,33.6,55.2,5.5,83.94,1
+Cabbage,Head Formation,Sehore,22.1,98.0,43.9,71.56,2
+Tomato,Fruit Set,Bhopal,31.2,66.6,8.6,82.49,1
+Cabbage,Maturity,Jabalpur,24.5,65.7,13.4,72.61,1
+Tomato,Flowering,Sagar,27.4,82.6,22.7,79.11,2
+Tomato,Vegetative,Sagar,24.7,67.0,4.9,73.0,0
+Tomato,Vegetative,Sagar,27.3,70.6,10.7,77.35,1
+Tomato,Flowering,Indore,20.6,60.9,14.4,66.67,0
+Cabbage,Maturity,Indore,26.2,62.9,14.0,74.74,0
+Tomato,Flowering,Indore,20.9,38.8,73.1,65.67,0
+Cabbage,Maturity,Sagar,18.0,43.8,5.5,62.33,0
+Cabbage,Seedling,Betul,16.5,50.5,3.7,60.64,0
+Cabbage,Seedling,Jabalpur,27.0,80.8,29.5,78.12,1
+Tomato,Seedling,Sagar,37.7,41.6,9.9,86.23,0
+Cabbage,Head Formation,Sagar,18.5,64.6,74.8,63.79,2
+Tomato,Vegetative,Betul,30.0,54.9,3.7,79.03,0
+Cabbage,Seedling,Sehore,33.8,73.3,27.1,87.74,0
+Cabbage,Vegetative,Indore,16.3,65.8,11.0,60.65,0
+Tomato,Flowering,Indore,22.0,59.9,45.4,68.56,0
+Tomato,Seedling,Indore,25.8,71.4,44.1,75.11,1
+Cabbage,Seedling,Sagar,25.1,51.5,22.9,71.96,0
+Cabbage,Vegetative,Sehore,25.4,89.6,9.2,76.54,2
+Tomato,Vegetative,Sehore,27.9,68.4,14.2,77.88,1
+Tomato,Vegetative,Jabalpur,22.7,60.3,0.6,69.55,0
+Cabbage,Seedling,Bhopal,24.0,56.8,5.3,71.0,0
+Tomato,Seedling,Indore,28.9,82.6,6.5,81.51,1
+Tomato,Flowering,Jabalpur,20.9,46.8,7.5,66.19,0
+Tomato,Seedling,Indore,32.8,78.3,50.8,87.01,2
+Tomato,Flowering,Betul,25.6,58.0,27.0,73.33,1
+Tomato,Seedling,Indore,29.4,60.2,3.9,78.88,0
+Cabbage,Vegetative,Indore,32.4,91.4,2.5,88.76,1
+Cabbage,Vegetative,Jabalpur,17.4,70.9,115.3,62.5,1
+Cabbage,Vegetative,Bhopal,10.3,80.5,6.2,51.36,1
+Cabbage,Vegetative,Jabalpur,19.3,62.9,16.4,64.94,1
+Cabbage,Head Formation,Sehore,20.2,76.8,15.1,66.97,2
+Cabbage,Vegetative,Bhopal,19.5,63.3,14.4,65.29,1
+Tomato,Fruit Set,Sehore,23.9,76.8,0.7,72.88,0
+Tomato,Fruit Set,Sagar,29.6,73.8,32.8,81.3,2
+Cabbage,Vegetative,Sagar,13.4,71.1,14.4,56.44,0
+Cabbage,Maturity,Sagar,20.1,82.9,11.3,67.23,1
+Tomato,Flowering,Sagar,26.0,57.6,28.1,73.88,1
+Tomato,Vegetative,Bhopal,29.6,55.8,9.2,78.59,0
+Cabbage,Head Formation,Sagar,14.2,95.4,0.2,57.63,1
+Tomato,Seedling,Jabalpur,21.5,81.3,8.3,69.44,0
+Tomato,Vegetative,Sagar,22.3,61.6,8.2,69.08,0
+Tomato,Vegetative,Bhopal,18.1,85.4,1.0,63.99,0
+Tomato,Vegetative,Bhopal,32.6,45.9,23.5,80.8,0
+Tomato,Fruit Set,Jabalpur,27.5,55.6,5.6,75.73,0
+Tomato,Flowering,Jabalpur,34.4,81.6,55.9,90.17,2
+Tomato,Fruit Set,Sehore,28.2,84.4,2.5,80.68,2
+Cabbage,Seedling,Indore,20.5,66.5,14.7,66.86,1
+Cabbage,Head Formation,Jabalpur,16.6,68.9,8.3,61.24,0
+Cabbage,Vegetative,Indore,26.9,62.5,4.8,75.74,1
+Cabbage,Maturity,Bhopal,20.5,89.3,50.1,68.21,2
+Tomato,Fruit Set,Sagar,31.7,57.7,35.8,81.8,1
+Tomato,Seedling,Sehore,31.1,87.6,3.2,85.82,1
+Cabbage,Maturity,Sagar,33.2,76.3,17.6,87.25,0
+Cabbage,Vegetative,Indore,20.6,87.1,2.9,68.29,2
+Cabbage,Maturity,Bhopal,17.2,94.5,31.7,62.76,1
+Cabbage,Seedling,Jabalpur,26.9,66.7,43.5,76.25,2
+Cabbage,Vegetative,Jabalpur,20.7,72.1,1.7,67.52,2
+Tomato,Vegetative,Indore,26.5,57.4,6.1,74.54,0
+Tomato,Fruit Set,Jabalpur,25.9,66.8,4.9,74.74,2
+Tomato,Fruit Set,Bhopal,28.8,69.2,79.4,79.43,2
+Cabbage,Head Formation,Sehore,14.5,64.4,5.9,58.04,0
+Tomato,Flowering,Sagar,29.8,65.3,17.7,80.36,1
+Tomato,Flowering,Sagar,19.1,69.7,17.0,64.94,0
+Tomato,Fruit Set,Indore,35.6,66.8,13.7,89.08,0
+Tomato,Fruit Set,Betul,23.1,58.3,29.4,69.98,0
+Tomato,Fruit Set,Sagar,20.1,92.2,24.0,67.74,1
+Cabbage,Maturity,Sagar,11.6,56.6,31.2,54.11,0
+Cabbage,Head Formation,Sehore,19.6,58.6,18.0,65.16,0
+Tomato,Fruit Set,Bhopal,34.5,41.9,49.4,82.38,0
+Cabbage,Seedling,Jabalpur,36.0,56.9,6.2,87.49,0
+Tomato,Fruit Set,Sagar,31.3,69.7,26.5,83.16,2
+Tomato,Seedling,Bhopal,30.4,89.2,4.6,84.91,1
+Tomato,Fruit Set,Sehore,24.5,64.7,0.9,72.54,1
+Cabbage,Maturity,Betul,12.9,68.7,12.7,55.72,0
+Cabbage,Vegetative,Bhopal,14.7,77.3,16.5,58.32,1
+Cabbage,Maturity,Sagar,18.1,61.0,5.6,63.1,0
+Cabbage,Maturity,Sagar,27.1,44.3,17.8,73.7,0
+Tomato,Seedling,Jabalpur,27.7,63.9,13.6,77.12,0
+Tomato,Vegetative,Sehore,19.6,59.9,8.0,65.15,0
+Cabbage,Head Formation,Bhopal,23.8,61.7,50.7,71.31,1
+Cabbage,Seedling,Jabalpur,26.3,83.5,22.8,77.44,1
+Cabbage,Maturity,Betul,27.8,76.5,75.8,78.9,2
+Cabbage,Head Formation,Betul,31.4,92.7,13.7,87.28,1
+Tomato,Fruit Set,Sehore,20.1,71.6,1.5,66.5,0
+Cabbage,Vegetative,Jabalpur,24.9,58.2,5.8,72.47,0
+Cabbage,Vegetative,Bhopal,17.9,84.2,3.3,63.6,1
+Cabbage,Seedling,Bhopal,18.4,46.2,9.7,62.92,0
+Cabbage,Head Formation,Jabalpur,13.6,77.4,3.5,56.67,1
+Tomato,Fruit Set,Sagar,29.4,53.8,5.0,77.99,1
+Cabbage,Vegetative,Jabalpur,17.1,76.7,16.2,62.1,1
+Cabbage,Maturity,Jabalpur,17.9,71.4,6.7,63.26,0
+Tomato,Fruit Set,Sagar,32.4,85.9,2.9,87.85,2
+Tomato,Fruit Set,Indore,25.9,88.3,1.7,77.34,2
+Cabbage,Seedling,Bhopal,21.0,71.6,35.8,67.97,2
+Tomato,Seedling,Betul,17.8,71.8,15.4,63.15,0
+Tomato,Flowering,Indore,27.6,92.4,16.2,80.69,2
+Cabbage,Maturity,Sehore,25.1,77.4,7.6,74.72,1
+Cabbage,Seedling,Indore,16.2,83.1,28.4,60.81,0
+Tomato,Vegetative,Betul,28.4,71.0,9.3,79.12,0
+Cabbage,Head Formation,Indore,15.5,92.1,26.4,59.77,1
+Cabbage,Maturity,Sagar,23.6,85.9,47.8,73.23,2
+Cabbage,Vegetative,Sehore,21.7,66.0,51.7,68.55,2
+Cabbage,Head Formation,Jabalpur,32.6,67.5,2.8,84.73,0
+Tomato,Vegetative,Jabalpur,27.5,94.7,10.5,80.86,1
+Tomato,Flowering,Sagar,24.4,69.1,0.4,72.8,1
+Cabbage,Maturity,Indore,20.3,68.5,22.2,66.62,1
+Cabbage,Vegetative,Bhopal,18.3,77.3,3.9,64.09,2
+Cabbage,Maturity,Indore,16.9,68.3,16.0,61.6,0
+Cabbage,Vegetative,Sagar,18.5,60.4,6.4,63.65,1
+Tomato,Vegetative,Bhopal,30.4,85.6,5.5,84.46,1
+Cabbage,Maturity,Indore,26.0,53.5,130.0,73.43,1
+Cabbage,Head Formation,Jabalpur,22.2,56.8,3.7,68.55,1
+Cabbage,Vegetative,Indore,19.1,85.0,9.5,65.6,2
+Cabbage,Vegetative,Sehore,15.3,85.2,6.4,59.47,1
+Cabbage,Vegetative,Sehore,25.9,63.2,22.8,74.44,1
+Cabbage,Maturity,Sagar,13.7,76.4,18.4,56.84,0
+Cabbage,Head Formation,Indore,18.3,63.8,109.6,63.51,2
+Tomato,Seedling,Betul,20.9,78.9,2.0,68.17,0
+Tomato,Flowering,Betul,19.5,67.5,15.5,65.43,0
+Tomato,Vegetative,Sehore,36.3,52.6,14.6,86.93,0
+Tomato,Flowering,Jabalpur,33.9,77.4,18.1,88.56,2
+Tomato,Seedling,Sehore,26.8,53.4,2.9,74.46,0
+Tomato,Flowering,Jabalpur,29.4,81.9,39.0,82.13,2
+Tomato,Flowering,Jabalpur,28.8,52.1,41.1,77.0,1
+Tomato,Flowering,Bhopal,22.6,78.1,19.0,70.84,1
+Tomato,Seedling,Bhopal,31.5,96.6,2.8,88.09,1
+Cabbage,Vegetative,Sagar,20.6,39.0,0.2,65.3,0
+Cabbage,Head Formation,Indore,18.7,80.3,11.1,64.81,2
+Tomato,Fruit Set,Jabalpur,16.4,51.6,66.0,60.52,0
+Cabbage,Head Formation,Jabalpur,15.3,74.4,4.4,59.25,0
+Cabbage,Seedling,Jabalpur,13.5,63.3,6.1,56.66,0
+Tomato,Fruit Set,Bhopal,31.6,53.2,17.6,80.78,1
+Cabbage,Head Formation,Sehore,26.7,69.8,38.5,76.29,2
+Tomato,Seedling,Sagar,27.3,57.2,22.0,75.64,0
+Tomato,Flowering,Sehore,29.3,50.7,7.4,77.37,0
+Tomato,Vegetative,Indore,28.2,73.6,5.8,79.05,1
+Tomato,Vegetative,Betul,35.9,93.7,19.0,95.18,0
+Tomato,Flowering,Sehore,26.7,76.4,2.4,77.17,2
+Cabbage,Seedling,Sehore,23.4,78.9,10.3,72.15,1
+Cabbage,Head Formation,Bhopal,35.7,78.3,28.0,91.62,1
+Cabbage,Vegetative,Betul,29.4,55.0,25.4,78.14,0
+Cabbage,Vegetative,Betul,13.4,80.7,24.4,56.31,1
+Tomato,Fruit Set,Indore,25.1,55.3,2.0,72.44,1
+Tomato,Fruit Set,Sagar,22.2,59.7,4.9,68.85,0
+Tomato,Vegetative,Bhopal,26.6,53.1,28.5,74.11,1
+Tomato,Vegetative,Jabalpur,29.8,72.8,13.8,81.46,1
+Tomato,Fruit Set,Sehore,25.8,93.3,12.2,77.74,2
+Cabbage,Maturity,Sagar,15.1,69.0,16.5,58.91,0
+Cabbage,Vegetative,Betul,27.1,62.3,14.2,75.95,2
+Cabbage,Maturity,Sagar,21.4,70.6,30.2,68.47,2
+Cabbage,Vegetative,Indore,23.0,81.3,8.1,71.86,2
+Tomato,Seedling,Sagar,14.0,78.1,3.4,57.29,0
+Tomato,Flowering,Jabalpur,14.0,82.1,11.4,57.27,0
+Tomato,Flowering,Sagar,29.3,76.8,38.8,81.31,2
+Cabbage,Maturity,Bhopal,31.6,87.8,9.5,86.82,0
+Tomato,Seedling,Bhopal,27.7,73.9,13.6,78.42,1
+Tomato,Fruit Set,Betul,24.8,65.4,11.3,72.98,1
+Cabbage,Head Formation,Indore,24.1,75.4,39.0,72.97,2
+Tomato,Fruit Set,Indore,27.0,72.8,15.0,77.2,2
+Tomato,Flowering,Betul,29.4,68.4,24.5,80.23,1
+Tomato,Flowering,Betul,19.3,73.7,13.9,65.41,1
+Cabbage,Seedling,Jabalpur,19.9,59.7,77.1,65.62,0
+Cabbage,Seedling,Sagar,29.5,80.4,73.0,82.21,2
+Cabbage,Head Formation,Indore,29.9,81.2,26.1,82.92,2
+Tomato,Flowering,Indore,24.4,40.3,24.4,70.0,1
+Cabbage,Seedling,Sagar,16.5,75.2,24.3,61.22,0
+Cabbage,Seedling,Sehore,17.6,84.1,1.3,63.2,0
+Tomato,Fruit Set,Sehore,26.3,67.9,1.8,75.51,2
+Tomato,Fruit Set,Indore,28.3,80.0,7.8,80.09,2
+Tomato,Seedling,Sagar,18.9,59.8,11.5,64.28,0
+Tomato,Vegetative,Betul,27.7,88.6,10.9,80.27,1
+Tomato,Seedling,Jabalpur,30.8,41.3,3.5,77.82,0
+Cabbage,Seedling,Betul,25.2,81.2,0.5,75.34,1
+Tomato,Fruit Set,Jabalpur,23.8,66.1,1.0,71.68,0
+Cabbage,Maturity,Bhopal,28.3,59.8,13.0,77.37,0
+Tomato,Seedling,Betul,14.0,98.0,11.9,57.21,0
+Tomato,Seedling,Betul,25.8,70.0,32.9,74.96,2
+Cabbage,Maturity,Indore,28.6,80.2,11.0,80.7,1
+Tomato,Flowering,Bhopal,29.1,69.8,5.3,79.91,2
+Tomato,Fruit Set,Sehore,19.8,50.2,18.0,64.97,0
+Tomato,Seedling,Betul,30.2,54.3,2.6,79.12,0
+Tomato,Fruit Set,Indore,25.3,84.9,17.3,75.87,2
+Tomato,Flowering,Sagar,26.3,71.1,9.4,75.83,1
+Tomato,Flowering,Sehore,31.0,84.8,2.2,85.28,2
+Tomato,Fruit Set,Bhopal,26.8,59.6,19.9,75.16,1
+Tomato,Flowering,Sehore,31.9,79.6,1.8,85.87,2
+Cabbage,Seedling,Indore,24.4,76.8,20.4,73.62,1
+Tomato,Seedling,Bhopal,18.0,75.6,5.4,63.6,0
+Cabbage,Seedling,Betul,19.0,56.5,29.6,64.25,0
+Cabbage,Seedling,Betul,11.1,85.0,18.8,52.5,0
+Tomato,Vegetative,Jabalpur,24.6,63.8,21.6,72.57,1
+Cabbage,Maturity,Indore,27.3,92.2,1.1,80.13,1
+Cabbage,Head Formation,Sehore,27.9,81.1,14.1,79.67,2
+Cabbage,Maturity,Sehore,21.9,87.9,22.5,70.48,1
+Tomato,Vegetative,Betul,22.3,75.2,2.5,70.21,0
+Tomato,Flowering,Sehore,29.8,98.0,7.1,85.34,2
+Tomato,Fruit Set,Bhopal,27.6,48.8,3.6,74.94,0
+Cabbage,Maturity,Indore,28.4,87.8,120.7,81.37,2
+Tomato,Flowering,Sehore,31.4,91.3,1.2,87.06,2
+Tomato,Fruit Set,Sagar,31.6,93.6,7.4,87.85,2
+Cabbage,Maturity,Sehore,22.1,69.0,3.1,69.45,1
+Tomato,Vegetative,Jabalpur,27.8,63.1,5.4,77.03,1
+Cabbage,Head Formation,Bhopal,20.7,72.7,23.6,67.51,1
+Cabbage,Maturity,Betul,23.1,80.0,15.7,71.87,1
+Cabbage,Seedling,Betul,22.3,73.9,17.5,70.11,0
+Tomato,Vegetative,Betul,41.1,49.9,3.2,92.55,0
+Cabbage,Head Formation,Bhopal,26.9,80.3,0.3,78.0,2
+Cabbage,Maturity,Bhopal,21.9,49.8,8.3,67.64,0
+Tomato,Seedling,Sagar,28.7,77.2,2.5,80.44,1
+Tomato,Fruit Set,Indore,33.6,40.7,2.8,81.11,0
+Cabbage,Seedling,Bhopal,36.0,40.2,59.4,83.88,0
+Cabbage,Head Formation,Bhopal,22.7,59.2,7.9,69.5,0
+Tomato,Vegetative,Sehore,25.5,47.0,8.3,71.95,0
+Tomato,Flowering,Indore,27.1,69.8,21.4,76.91,1
+Cabbage,Seedling,Betul,20.9,71.3,35.2,67.75,1
+Cabbage,Seedling,Indore,19.0,52.4,3.4,63.95,0
+Cabbage,Head Formation,Sagar,21.6,81.9,2.4,69.55,2
+Cabbage,Head Formation,Sagar,23.0,65.1,13.8,70.39,1
+Tomato,Flowering,Sagar,25.9,53.5,3.2,73.31,1
+Tomato,Seedling,Jabalpur,20.6,71.4,50.2,67.28,0
+Tomato,Flowering,Sehore,14.0,76.2,53.8,57.3,1
+Tomato,Vegetative,Sehore,19.3,78.6,0.4,65.68,0
+Cabbage,Vegetative,Sehore,16.6,86.4,19.0,61.6,1
+Cabbage,Maturity,Sehore,12.6,69.9,27.0,55.23,0
+Tomato,Vegetative,Jabalpur,27.9,58.3,3.9,76.66,0
+Tomato,Flowering,Indore,34.7,73.8,0.9,89.15,1
+Cabbage,Vegetative,Betul,25.0,60.7,27.8,72.82,1
+Cabbage,Vegetative,Betul,14.6,82.9,11.0,58.25,1
+Tomato,Flowering,Jabalpur,31.7,65.6,37.0,83.04,2
+Tomato,Vegetative,Sehore,27.0,77.7,4.4,77.81,1
+Tomato,Vegetative,Jabalpur,33.0,60.2,60.5,84.0,1
+Cabbage,Head Formation,Jabalpur,24.7,95.0,10.3,76.02,2
+Cabbage,Vegetative,Betul,15.7,58.5,15.1,59.66,0
+Cabbage,Head Formation,Bhopal,22.4,35.7,13.3,67.22,0
+Cabbage,Seedling,Jabalpur,14.0,60.6,28.1,57.4,0
+Tomato,Seedling,Jabalpur,20.6,79.7,24.0,67.88,0
+Cabbage,Vegetative,Indore,23.2,53.9,1.8,69.71,0
+Cabbage,Seedling,Indore,27.5,60.2,13.9,76.22,0
+Cabbage,Seedling,Betul,18.1,64.2,26.1,63.26,1
+Tomato,Fruit Set,Sehore,39.7,87.6,2.8,100.37,1
+Tomato,Vegetative,Bhopal,28.2,57.5,0.9,76.93,0
+Cabbage,Seedling,Bhopal,19.3,65.9,5.8,65.13,1
+Tomato,Flowering,Indore,26.2,63.7,10.7,74.85,1
+Tomato,Flowering,Sagar,29.5,64.8,18.5,79.86,1
+Tomato,Vegetative,Bhopal,20.1,79.0,5.5,67.06,0
+Cabbage,Vegetative,Jabalpur,30.0,95.4,59.3,85.22,2
+Tomato,Flowering,Bhopal,32.3,61.2,89.3,83.15,2
+Cabbage,Maturity,Betul,18.5,60.8,9.1,63.65,0
+Cabbage,Vegetative,Sehore,33.5,48.7,8.0,82.53,0
+Cabbage,Maturity,Sehore,18.5,73.0,9.9,64.19,1
+Cabbage,Maturity,Jabalpur,25.7,34.7,7.5,70.86,0
+Cabbage,Seedling,Indore,20.3,55.2,45.0,65.86,1
+Tomato,Seedling,Sagar,29.2,56.5,24.6,78.12,0
+Tomato,Flowering,Sehore,31.7,38.9,4.2,78.52,1
+Cabbage,Head Formation,Sehore,23.3,72.9,20.7,71.47,1
+Tomato,Flowering,Sehore,20.9,64.7,11.9,67.28,0
+Tomato,Vegetative,Jabalpur,30.3,56.8,11.1,79.63,0
+Tomato,Vegetative,Bhopal,26.5,67.1,38.0,75.76,2
+Tomato,Flowering,Jabalpur,32.6,58.7,7.5,83.2,0
+Cabbage,Seedling,Sagar,27.5,74.9,8.0,78.16,0
+Tomato,Flowering,Sehore,24.2,81.6,28.2,73.74,2
+Cabbage,Head Formation,Jabalpur,26.2,72.3,26.3,75.85,1
+Tomato,Fruit Set,Sehore,24.2,66.1,20.3,72.22,1
+Cabbage,Seedling,Jabalpur,21.1,68.7,12.6,67.94,0
+Tomato,Flowering,Betul,24.8,85.0,0.1,75.16,2
+Cabbage,Seedling,Bhopal,28.9,60.1,92.5,78.23,1
+Tomato,Vegetative,Bhopal,26.2,78.8,32.7,76.59,2
+Tomato,Seedling,Bhopal,21.7,68.2,31.6,68.74,0
+Cabbage,Head Formation,Indore,24.6,67.5,2.4,73.0,1
+Cabbage,Seedling,Sagar,28.2,70.9,33.4,78.78,1
+Cabbage,Vegetative,Bhopal,25.0,98.0,11.8,76.7,2
+Tomato,Vegetative,Sehore,32.4,35.7,19.6,78.71,0
+Tomato,Fruit Set,Betul,21.7,72.2,32.4,69.07,2
+Cabbage,Head Formation,Jabalpur,17.3,64.3,33.5,62.08,1
+Tomato,Vegetative,Betul,21.8,39.9,19.2,66.76,0
+Cabbage,Head Formation,Sehore,30.6,62.0,14.4,80.97,0
+Cabbage,Vegetative,Sehore,33.5,47.3,13.2,82.29,0
+Tomato,Fruit Set,Betul,33.6,69.2,2.6,86.57,2
+Tomato,Vegetative,Jabalpur,27.2,60.0,34.5,75.83,2
+Cabbage,Maturity,Betul,22.6,65.0,0.9,69.76,1
+Tomato,Vegetative,Sagar,25.3,83.2,8.0,75.75,1
+Cabbage,Seedling,Indore,12.2,49.3,21.1,55.06,0
+Cabbage,Seedling,Sagar,28.9,72.4,71.5,80.03,1
+Tomato,Fruit Set,Sagar,22.6,85.8,4.1,71.47,1
+Cabbage,Maturity,Sagar,22.0,77.4,14.2,69.96,2
+Tomato,Flowering,Betul,26.6,80.1,8.5,77.38,2
+Cabbage,Maturity,Sagar,27.9,97.9,0.4,81.96,1
+Cabbage,Seedling,Sagar,31.4,57.9,1.0,81.39,0
+Cabbage,Head Formation,Sagar,33.7,65.7,14.2,85.98,0
+Cabbage,Maturity,Sagar,25.8,76.5,12.3,75.71,1
+Cabbage,Maturity,Bhopal,26.0,55.6,3.1,73.65,0
+Cabbage,Seedling,Bhopal,19.0,77.9,19.6,65.26,1
+Tomato,Flowering,Bhopal,27.4,96.7,29.4,80.98,2
+Cabbage,Seedling,Indore,26.0,87.2,18.8,77.26,1
+Tomato,Flowering,Indore,26.6,80.6,14.4,77.5,2
+Cabbage,Head Formation,Jabalpur,31.7,73.0,49.2,84.35,1
+Cabbage,Vegetative,Betul,16.4,91.0,5.1,61.38,1
+Tomato,Vegetative,Indore,30.7,27.9,4.2,75.51,0
+Cabbage,Head Formation,Betul,27.3,56.1,1.7,75.49,0
+Cabbage,Seedling,Bhopal,20.9,93.5,19.6,69.17,1
+Cabbage,Maturity,Betul,28.0,83.0,5.7,80.1,1
+Cabbage,Seedling,Jabalpur,21.5,72.5,2.9,68.75,1
+Tomato,Flowering,Bhopal,25.2,89.9,12.2,76.33,2
+Tomato,Fruit Set,Jabalpur,27.4,58.0,0.1,75.85,1
+Cabbage,Maturity,Indore,27.0,90.0,29.2,79.3,1
+Tomato,Seedling,Indore,21.3,78.1,8.7,68.86,0
+Tomato,Fruit Set,Betul,31.1,71.7,0.4,83.19,1
+Tomato,Seedling,Betul,27.3,36.4,0.8,72.89,0
+Cabbage,Maturity,Sehore,18.4,67.2,70.8,63.75,2
+Tomato,Flowering,Sagar,27.4,56.5,38.6,75.61,2
+Tomato,Vegetative,Jabalpur,22.0,67.4,4.5,69.16,0
+Tomato,Vegetative,Betul,29.8,98.0,11.8,85.25,1
+Tomato,Seedling,Jabalpur,31.3,70.4,3.9,83.33,0
+Cabbage,Seedling,Jabalpur,24.2,62.9,6.8,71.91,1
+Cabbage,Seedling,Sehore,11.4,51.6,7.1,53.97,0
+Cabbage,Maturity,Betul,27.9,82.5,19.2,79.8,1
+Tomato,Seedling,Sehore,33.0,81.8,5.7,88.01,1
+Cabbage,Seedling,Jabalpur,20.3,88.1,42.6,67.87,2
+Tomato,Seedling,Bhopal,21.6,50.9,1.9,67.4,0
+Tomato,Flowering,Jabalpur,30.9,83.8,7.5,84.94,2
+Cabbage,Seedling,Indore,31.3,32.3,26.5,76.88,0
+Cabbage,Vegetative,Sehore,21.3,62.8,9.2,67.78,1
+Cabbage,Seedling,Jabalpur,19.5,69.7,60.4,65.56,1
+Tomato,Fruit Set,Indore,33.8,76.9,0.7,88.36,2
+Tomato,Seedling,Bhopal,21.3,57.4,7.1,67.39,0

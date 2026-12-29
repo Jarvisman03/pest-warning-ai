@@ -1,0 +1,14 @@
+{
+  "Random Forest": {
+    "accuracy": 77.33,
+    "precision_macro": 78.2,
+    "recall_macro": 78.18,
+    "f1_macro": 78.1
+  },
+  "XGBoost": {
+    "accuracy": 76.83,
+    "precision_macro": 78.22,
+    "recall_macro": 77.33,
+    "f1_macro": 77.65
+  }
+}
